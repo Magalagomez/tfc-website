@@ -34,7 +34,7 @@ layout: base.njk
         {% if servings %}<div class="stepper" aria-label="Servings"><button type="button" data-step="-1" aria-label="Fewer servings">−</button><span><span data-serv>{{ servings }}</span> servings</span><button type="button" data-step="1" aria-label="More servings">+</button></div>{% endif %}
       </div>
       <ul class="checklist">
-        {% for i in ingredients %}<li><label><input type="checkbox"> <span data-ing="{{ i }}" itemprop="recipeIngredient">{{ i }}</span></label></li>{% endfor %}
+        {% for i in ingredients %}{% if i | trim | last == ":" %}<li class="ing-group">{{ i | trim | replace(r/:$/, "") }}</li>{% else %}<li><label><input type="checkbox"> <span data-ing="{{ i }}" itemprop="recipeIngredient">{{ i }}</span></label></li>{% endif %}{% endfor %}
       </ul>
     </aside>
 
