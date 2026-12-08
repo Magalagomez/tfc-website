@@ -1,9 +1,9 @@
 ---
-title: "Healthy(er) Pancakes"
-date: 2026-12-08T19:15:00
+title: "Healthy Pancakes"
+date: 2026-12-08T19:00:00
 category: breakfast
 description: "The only pancake recipe you need. I could eat this for breakfast every day."
-image: "/images/uploads/healthier-pancakes.jpg"
+image: "/images/uploads/healthy-pancakes.jpg"
 image_alt: "A tall stack of pancakes with almond butter drizzle, blueberries, raspberries, hazelnuts and cacao nibs"
 prep_time:
 cook_time:
