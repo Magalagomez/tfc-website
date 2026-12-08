@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Categories
+section: categories
+permalink: /categories/
+---
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | rel }}">Home</a> / <span>Categories</span></nav>
+    <h1 class="display">Categories <span class="spark">✦</span></h1>
+    <p class="lead">Pick a meal, then filter by time or diet.</p>
+  </div>
+</section>
+<section class="wrap section">
+  {% include "category-circles.njk" %}
+</section>

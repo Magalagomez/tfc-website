@@ -1,0 +1,71 @@
+---
+layout: base.njk
+---
+{% from "card.njk" import card %}
+{% set total = (prep_time or 0) + (cook_time or 0) %}
+<article class="recipe" itemscope itemtype="https://schema.org/Recipe">
+  <header class="wrap recipe-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | rel }}">Home</a> / <a href="{{ ('/categories/' + category + '/') | rel }}">{{ category | catName(categories) }}</a> / <span>{{ title }}</span></nav>
+    <p class="pills"><span class="pill pill-dark">{{ category | catName(categories) }}</span>{% for d in diet %} <span class="pill">{{ d }}</span>{% endfor %}{% if total and total <= 30 %} <span class="pill">Under 30 min</span>{% endif %}</p>
+    <h1 class="display" itemprop="name">{{ title }}</h1>
+    {% if description %}<p class="lead" itemprop="description">{{ description }}</p>{% endif %}
+    <dl class="facts">
+      {% if prep_time %}<div><dt>Prep</dt><dd>{{ prep_time | minutes }}</dd></div>{% endif %}
+      {% if cook_time %}<div><dt>Cook</dt><dd>{{ cook_time | minutes }}</dd></div>{% endif %}
+      {% if total %}<div><dt>Total</dt><dd>{{ total | minutes }}</dd></div>{% endif %}
+      {% if servings %}<div><dt>Serves</dt><dd itemprop="recipeYield">{{ servings }}</dd></div>{% endif %}
+      {% if difficulty %}<div><dt>Difficulty</dt><dd>{{ difficulty }}</dd></div>{% endif %}
+    </dl>
+    <div class="actions">
+      <a class="btn btn-dark" href="#ingredients">Jump to recipe</a>
+      <button class="btn btn-outline" type="button" onclick="window.print()">Print</button>
+      <button class="btn btn-outline" type="button" data-share>Share</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="recipe-hero">{% if image %}<img src="{{ image | rel }}" alt="{{ image_alt or title }}" itemprop="image">{% else %}<span class="ph">✦</span>{% endif %}</div>
+  </div>
+
+  <div class="wrap recipe-body">
+    <aside class="ingredients" id="ingredients" data-servings="{{ servings or 0 }}">
+      <div class="ing-head">
+        <h2>Ingredients</h2>
+        {% if servings %}<div class="stepper" aria-label="Servings"><button type="button" data-step="-1" aria-label="Fewer servings">−</button><span><span data-serv>{{ servings }}</span> servings</span><button type="button" data-step="1" aria-label="More servings">+</button></div>{% endif %}
+      </div>
+      <ul class="checklist">
+        {% for i in ingredients %}<li><label><input type="checkbox"> <span data-ing="{{ i }}" itemprop="recipeIngredient">{{ i }}</span></label></li>{% endfor %}
+      </ul>
+    </aside>
+
+    <div class="instructions">
+      <h2>Instructions</h2>
+      <ol class="steps">
+        {% for s in steps %}<li itemprop="recipeInstructions">{{ s }}</li>{% endfor %}
+      </ol>
+      {% if tips %}<div class="tips"><h3>✦ Tips from the kitchen</h3><p>{{ tips }}</p></div>{% endif %}
+      {% if content | striptags | trim %}<div class="prose story">{{ content | safe }}</div>{% endif %}
+      {% if nutrition and nutrition.calories %}
+      <h3 class="nut-h">Nutrition per serving</h3>
+      <div class="nutrition">
+        <div><strong>{{ nutrition.calories }}</strong><span>Calories</span></div>
+        {% if nutrition.protein %}<div><strong>{{ nutrition.protein }} g</strong><span>Protein</span></div>{% endif %}
+        {% if nutrition.carbs %}<div><strong>{{ nutrition.carbs }} g</strong><span>Carbs</span></div>{% endif %}
+        {% if nutrition.fat %}<div><strong>{{ nutrition.fat }} g</strong><span>Fat</span></div>{% endif %}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  {% if labels and labels.length %}
+  <div class="wrap tags"><strong>Tags:</strong>{% for l in labels %} <a class="pill" href="{{ '/recipes/' | rel }}?q={{ l | urlencode }}">{{ l }}</a>{% endfor %}</div>
+  {% endif %}
+
+  {% set rel_list = collections.recipes | related(page, category) %}
+  {% if rel_list.length %}
+  <section class="wrap section">
+    <h2 class="h2">You might also like</h2>
+    <div class="grid grid-4">{% for r in rel_list %}{{ card(r, categories, r.url | rel, r.data.image | rel) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+</article>

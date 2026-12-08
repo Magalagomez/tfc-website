@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: All recipes
+section: recipes
+permalink: /recipes/
+---
+{% set list = collections.recipes %}
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | rel }}">Home</a> / <span>Recipes</span></nav>
+    <h1 class="display">All recipes <span class="spark">✦</span></h1>
+    <p class="lead">Every recipe on {{ site.name }}, newest first.</p>
+    <div class="chips">
+      <a class="chip is-active" href="{{ '/recipes/' | rel }}">All recipes</a>
+      {% for c in categories %}<a class="chip" href="{{ ('/categories/' + c.slug + '/') | rel }}">{{ c.name }}</a>{% endfor %}
+    </div>
+  </div>
+</section>
+{% include "listing.njk" %}

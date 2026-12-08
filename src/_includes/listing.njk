@@ -1,0 +1,28 @@
+{% from "card.njk" import card %}
+<section class="wrap listing" data-listing>
+  <aside class="filters" aria-label="Filters">
+    <div class="filters-head"><h2>Filters</h2><button type="button" class="link-btn" data-clear>Clear all</button></div>
+    <fieldset><legend>Total time</legend>
+      {% for t in filters.time %}<label><input type="radio" name="time" value="{{ t.value }}"> {{ t.label }}</label>{% endfor %}
+    </fieldset>
+    <fieldset><legend>Diet</legend>
+      {% for d in filters.diet %}<label><input type="checkbox" name="diet" value="{{ d }}"> {{ d }}</label>{% endfor %}
+    </fieldset>
+    <fieldset><legend>Difficulty</legend>
+      {% for d in filters.difficulty %}<label><input type="checkbox" name="difficulty" value="{{ d }}"> {{ d }}</label>{% endfor %}
+    </fieldset>
+  </aside>
+  <div class="results">
+    <div class="results-bar">
+      <p><strong data-count>{{ list.length }}</strong> <span data-count-word>{{ "recipe" if list.length == 1 else "recipes" }}</span><span data-query-note></span></p>
+      <label class="sort">Sort by
+        <select data-sort><option value="new">Newest</option><option value="quick">Quickest</option><option value="az">A to Z</option></select>
+      </label>
+    </div>
+    <div class="grid grid-3" data-grid>
+      {% for r in list %}{{ card(r, categories, r.url | rel, r.data.image | rel) }}{% endfor %}
+    </div>
+    <p class="empty" data-empty {% if list.length %}hidden{% endif %}>No recipes match yet. Try clearing a filter.</p>
+    <div class="center"><button type="button" class="btn btn-outline" data-more hidden>Load more recipes</button></div>
+  </div>
+</section>

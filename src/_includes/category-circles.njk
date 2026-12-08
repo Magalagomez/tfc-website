@@ -1,0 +1,11 @@
+<div class="circles">
+  {% for c in categories %}
+    {% set inCat = collections.recipes | byCategory(c.slug) %}
+    {% set cover = inCat[0] %}
+    <a class="circle-item" href="{{ ('/categories/' + c.slug + '/') | rel }}">
+      <span class="circle">{% if cover and cover.data.image %}<img src="{{ cover.data.image | rel }}" alt="" loading="lazy">{% else %}<span class="ph">✦</span>{% endif %}</span>
+      <span class="circle-name">{{ c.name }}</span>
+      <span class="meta">{{ inCat.length }} {{ "recipe" if inCat.length == 1 else "recipes" }}</span>
+    </a>
+  {% endfor %}
+</div>

@@ -1,0 +1,7 @@
+[
+  { "slug": "breakfast", "name": "Breakfast", "blurb": "Sweet, savory and ready fast to start your day." },
+  { "slug": "appetizers", "name": "Appetizers", "blurb": "Little bites for sharing, snacking and parties." },
+  { "slug": "lunch-and-dinners", "name": "Lunch and Dinners", "blurb": "Weeknight-friendly mains and cozy family meals." },
+  { "slug": "healthy-desserts", "name": "Healthy Desserts", "blurb": "Sweet treats with less sugar and more goodness." },
+  { "slug": "desserts", "name": "Desserts", "blurb": "Cakes, cookies and everything worth the indulgence." }
+]

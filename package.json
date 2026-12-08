@@ -1,0 +1,14 @@
+{
+  "name": "time-flies-cooking",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Time flies Cooking recipe website",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

@@ -1,0 +1,62 @@
+---
+layout: base.njk
+permalink: /
+---
+{% from "card.njk" import card %}
+{% set today = collections.recipes[0] %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">A new recipe every day</span>
+      <h1 class="hero-title">Recipes worth<br>your time</h1>
+      <p class="lead">{{ site.description }}</p>
+      <form class="big-search" action="{{ '/recipes/' | rel }}" role="search">
+        <label class="sr-only" for="bq">Search by recipe or ingredient</label>
+        <input id="bq" name="q" type="search" placeholder="Search by recipe or ingredient...">
+        <button class="btn btn-dark" type="submit">Search</button>
+      </form>
+      <p class="popular"><strong>Popular:</strong>
+        <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=30">Under 30 min</a>
+        <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?diet=Vegetarian">Vegetarian</a>
+        <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?difficulty=Easy">Easy</a>
+      </p>
+    </div>
+    {% if today %}
+    <a class="today" href="{{ today.url | rel }}">
+      <div class="today-img">{% if today.data.image %}<img src="{{ today.data.image | rel }}" alt="{{ today.data.image_alt or today.data.title }}">{% else %}<span class="ph">✦</span>{% endif %}</div>
+      <div class="today-body">
+        <span class="pill pill-dark">Today's recipe</span> <span class="pill">{{ today.data.category | catName(categories) }}</span>
+        <h2 class="today-title">{{ today.data.title }}</h2>
+        <p class="meta">{{ today.data | totalTime | minutes }}{% if today.data.servings %} · Serves {{ today.data.servings }}{% endif %}{% if today.data.difficulty %} · {{ today.data.difficulty }}{% endif %}</p>
+      </div>
+    </a>
+    {% endif %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <div><h2 class="h2">Browse by category</h2><p class="muted">Pick a meal, then filter by time or diet.</p></div>
+    <a class="see-all" href="{{ '/recipes/' | rel }}">See all recipes</a>
+  </div>
+  {% include "category-circles.njk" %}
+</section>
+
+<section class="strip">
+  <div class="wrap strip-row">
+    <strong>Short on time? Filter by:</strong>
+    <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=15">Under 15 min</a>
+    <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=30">Under 30 min</a>
+    {% for d in filters.diet %}<a class="chip chip-sm" href="{{ '/recipes/' | rel }}?diet={{ d | urlencode }}">{{ d }}</a>{% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <div><h2 class="h2">Fresh from the kitchen</h2><p class="muted">The newest recipes, posted daily.</p></div>
+    <a class="see-all" href="{{ '/recipes/' | rel }}">View all</a>
+  </div>
+  <div class="grid grid-4">
+    {% for r in collections.recipes | limit(8) %}{{ card(r, categories, r.url | rel, r.data.image | rel) }}{% endfor %}
+  </div>
+</section>

@@ -1,0 +1,9 @@
+{
+  "time": [
+    { "value": "15", "label": "Under 15 min" },
+    { "value": "30", "label": "Under 30 min" },
+    { "value": "60", "label": "Under 1 hour" }
+  ],
+  "diet": ["Vegetarian", "Vegan", "Gluten-free", "Dairy-free", "High protein"],
+  "difficulty": ["Easy", "Medium", "Advanced"]
+}

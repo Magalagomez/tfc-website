@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+  {% if preview %}<meta name="claude:search" content="Preview of a recipe website with a pastel lavender and pink look. Visitors browse recipes by category, filter by time, diet and difficulty, search, and open recipe pages with ingredient checklists, a servings scaler and step-by-step instructions.">{% endif %}
+  <meta name="description" content="{{ description or site.description }}">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  {% if image %}<meta property="og:image" content="{{ image }}">{% endif %}
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 19 13 30 16 19 19 16 30 13 19 2 16 13 13Z' fill='%237c4dff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Josefin+Sans:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/css/style.css' | rel }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="{{ '/' | rel }}" aria-label="{{ site.name }} home">
+        <span class="logo-sans">Time</span><span class="logo-script">flies</span><span class="logo-sans">Cooking</span>
+        <svg class="sparkles" viewBox="0 0 20 12" aria-hidden="true"><path d="M5.6 0 6.9 4.3 11.2 5.6 6.9 6.9 5.6 11.2 4.3 6.9 0 5.6 4.3 4.3Z"/><path d="M16.4 0 17.1 2.5 19.6 3.2 17.1 3.9 16.4 6.4 15.7 3.9 13.2 3.2 15.7 2.5Z"/></svg>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="{{ '/' | rel }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/recipes/' | rel }}" {% if section == 'recipes' %}aria-current="page"{% endif %}>Recipes</a>
+        <a href="{{ '/categories/' | rel }}" {% if section == 'categories' %}aria-current="page"{% endif %}>Categories</a>
+        <a href="{{ '/about/' | rel }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
+      </nav>
+      <form class="header-search" action="{{ '/recipes/' | rel }}" role="search">
+        <label class="sr-only" for="hq">Search recipes</label>
+        <input id="hq" name="q" type="search" placeholder="Search recipes...">
+      </form>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo logo-light" href="{{ '/' | rel }}">
+          <span class="logo-sans">Time</span><span class="logo-script">flies</span><span class="logo-sans">Cooking</span>
+          <svg class="sparkles" viewBox="0 0 20 12" aria-hidden="true"><path d="M5.6 0 6.9 4.3 11.2 5.6 6.9 6.9 5.6 11.2 4.3 6.9 0 5.6 4.3 4.3Z"/><path d="M16.4 0 17.1 2.5 19.6 3.2 17.1 3.9 16.4 6.4 15.7 3.9 13.2 3.2 15.7 2.5Z"/></svg>
+        </a>
+        <p class="muted-light">{{ site.tagline }}</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Recipes</h2>
+        <ul class="footer-links">
+          {% for c in categories %}<li><a href="{{ ('/categories/' + c.slug + '/') | rel }}">{{ c.name }}</a></li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">About</h2>
+        <ul class="footer-links">
+          <li><a href="{{ '/about/' | rel }}">Our story</a></li>
+          {% if site.email %}<li><a href="mailto:{{ site.email }}">Contact</a></li>{% endif %}
+          {% if site.instagram %}<li><a href="{{ site.instagram }}">Instagram</a></li>{% endif %}
+          {% if site.tiktok %}<li><a href="{{ site.tiktok }}">TikTok</a></li>{% endif %}
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">© {{ site.name }}</div>
+  </footer>
+  <script src="{{ '/js/site.js' | rel }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

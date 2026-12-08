@@ -1,0 +1,94 @@
+# Posting form for Pages CMS (https://app.pagescms.org).
+# Each recipe you post becomes a file in src/recipes and the site rebuilds itself.
+media:
+  input: src/images/uploads
+  output: /images/uploads
+
+content:
+  - name: recipes
+    label: Recipes
+    type: collection
+    path: src/recipes
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, date]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Recipe name, type: string, required: true }
+      - name: date
+        label: Publish date (pick a future day to schedule it)
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - { value: breakfast, label: Breakfast }
+            - { value: appetizers, label: Appetizers }
+            - { value: lunch-and-dinners, label: Lunch and Dinners }
+            - { value: healthy-desserts, label: Healthy Desserts }
+            - { value: desserts, label: Desserts }
+      - { name: description, label: Short description (1 or 2 sentences), type: text }
+      - { name: image, label: Main photo, type: image }
+      - { name: image_alt, label: Photo description (for accessibility), type: string }
+      - { name: prep_time, label: Prep time (minutes), type: number }
+      - { name: cook_time, label: Cook time (minutes), type: number }
+      - { name: servings, label: Servings, type: number }
+      - name: difficulty
+        label: Difficulty
+        type: select
+        options:
+          values:
+            - { value: Easy, label: Easy }
+            - { value: Medium, label: Medium }
+            - { value: Advanced, label: Advanced }
+      - name: diet
+        label: Diet
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: Vegetarian, label: Vegetarian }
+            - { value: Vegan, label: Vegan }
+            - { value: Gluten-free, label: Gluten-free }
+            - { value: Dairy-free, label: Dairy-free }
+            - { value: High protein, label: High protein }
+      - { name: labels, label: Tags (e.g. Kid-friendly, Meal prep), type: string, list: true }
+      - { name: ingredients, label: Ingredients (one per line, amount first), type: string, list: true }
+      - { name: steps, label: Steps (one per box), type: text, list: true }
+      - { name: tips, label: Tips from the kitchen (optional), type: text }
+      - name: nutrition
+        label: Nutrition per serving (optional)
+        type: object
+        fields:
+          - { name: calories, label: Calories, type: number }
+          - { name: protein, label: Protein (g), type: number }
+          - { name: carbs, label: Carbs (g), type: number }
+          - { name: fat, label: Fat (g), type: number }
+      - { name: draft, label: Hide this recipe (draft), type: boolean }
+      - { name: body, label: Story or extra notes (optional), type: rich-text }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: name, label: Site name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: description, label: Home page intro, type: text }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: tiktok, label: TikTok link, type: string }
+      - { name: email, label: Contact email, type: string }
+
+  - name: about
+    label: About page
+    type: file
+    path: src/about.md
+    fields:
+      - { name: title, label: Page title, type: string }
+      - { name: body, label: About text, type: rich-text }

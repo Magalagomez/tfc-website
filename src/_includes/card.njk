@@ -1,0 +1,19 @@
+{%- macro card(r, categories, href, img) -%}
+<article class="card"
+  data-title="{{ r.data.title | lower }}"
+  data-text="{{ (r.data.title + ' ' + (r.data.description or '') + ' ' + ((r.data.ingredients or []) | join(' ')) + ' ' + ((r.data.labels or []) | join(' '))) | lower }}"
+  data-category="{{ r.data.category }}"
+  data-time="{{ r.data | totalTime }}"
+  data-diet="{{ (r.data.diet or []) | join('|') }}"
+  data-difficulty="{{ r.data.difficulty }}"
+  data-date="{{ r.date.toISOString() }}">
+  <a class="card-link" href="{{ href }}">
+    <div class="card-img">
+      {% if r.data.image %}<img src="{{ img }}" alt="{{ r.data.image_alt or r.data.title }}" loading="lazy">{% else %}<span class="ph">✦</span>{% endif %}
+    </div>
+    <span class="pill">{{ r.data.category | catName(categories) }}</span>
+    <h3 class="card-title">{{ r.data.title }}</h3>
+    <p class="meta">{{ r.data | totalTime | minutes }}{% if r.data.difficulty %} · {{ r.data.difficulty }}{% endif %}</p>
+  </a>
+</article>
+{%- endmacro -%}

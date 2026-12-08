@@ -1,0 +1,25 @@
+---
+layout: base.njk
+section: categories
+pagination:
+  data: categories
+  size: 1
+  alias: cat
+permalink: "/categories/{{ cat.slug }}/"
+eleventyComputed:
+  title: "{{ cat.name }}"
+  description: "{{ cat.blurb }}"
+---
+{% set list = collections.recipes | byCategory(cat.slug) %}
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | rel }}">Home</a> / <a href="{{ '/recipes/' | rel }}">Recipes</a> / <span>{{ cat.name }}</span></nav>
+    <h1 class="display">{{ cat.name }} <span class="spark">✦</span></h1>
+    <p class="lead">{{ list.length }} {{ "recipe" if list.length == 1 else "recipes" }}. {{ cat.blurb }}</p>
+    <div class="chips">
+      <a class="chip" href="{{ '/recipes/' | rel }}">All recipes</a>
+      {% for c in categories %}<a class="chip{% if c.slug == cat.slug %} is-active{% endif %}" href="{{ ('/categories/' + c.slug + '/') | rel }}">{{ c.name }}</a>{% endfor %}
+    </div>
+  </div>
+</section>
+{% include "listing.njk" %}
