@@ -27,7 +27,7 @@ permalink: /
       <div class="today-body">
         <span class="pill pill-dark">Today's recipe</span> <span class="pill">{{ today.data.category | catName(categories) }}</span>
         <h2 class="today-title">{{ today.data.title }}</h2>
-        <p class="meta">{{ today.data | totalTime | minutes }}{% if today.data.servings %} · Serves {{ today.data.servings }}{% endif %}{% if today.data.difficulty %} · {{ today.data.difficulty }}{% endif %}</p>
+        {% set parts = [] %}{% set tt = today.data | totalTime %}{% if tt %}{% set parts = (parts.push(tt | minutes), parts) %}{% endif %}{% if today.data.servings %}{% set parts = (parts.push("Serves " + today.data.servings), parts) %}{% endif %}{% if today.data.difficulty %}{% set parts = (parts.push(today.data.difficulty), parts) %}{% endif %}<p class="meta">{{ parts | join(" · ") }}</p>
       </div>
     </a>
     {% endif %}

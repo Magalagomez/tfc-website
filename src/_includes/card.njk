@@ -13,7 +13,7 @@
     </div>
     <span class="pill">{{ r.data.category | catName(categories) }}</span>
     <h3 class="card-title">{{ r.data.title }}</h3>
-    <p class="meta">{{ r.data | totalTime | minutes }}{% if r.data.difficulty %} · {{ r.data.difficulty }}{% endif %}</p>
+    {% set tt = r.data | totalTime %}<p class="meta">{% if tt %}{{ tt | minutes }}{% endif %}{% if tt and r.data.difficulty %} · {% endif %}{{ r.data.difficulty or "" }}</p>
   </a>
 </article>
 {%- endmacro -%}
