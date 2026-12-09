@@ -2,6 +2,7 @@
 title: "Healthy(er) Carrot Cake"
 date: 2023-02-28T09:20:00
 category: healthy-desserts
+types: ["Cakes & Breads"]
 description: "My boyfriend had his birthday this weekend and I made him this carrot cake that he loves! The cake has no gluten, dairy or refined sugar."
 image: "/images/uploads/healthier-carrot-cake.jpg"
 image_position: "50% 26%"

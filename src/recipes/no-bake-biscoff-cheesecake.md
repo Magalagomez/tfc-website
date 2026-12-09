@@ -2,6 +2,7 @@
 title: "No-Bake Biscoff Cheesecake"
 date: 2024-02-27T16:38:00
 category: desserts
+types: ["Cakes"]
 description: "This 5-ingredient, no-bake Biscoff cheesecake is so good that my boyfriend asked for it a second time for his birthday. If you like the famous Biscoff cookies, you're going to love this recipe."
 image: "/images/uploads/no-bake-biscoff-cheesecake.jpg"
 image_alt: "No-Bake Biscoff Cheesecake"

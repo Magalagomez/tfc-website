@@ -2,6 +2,7 @@
 title: "Matcha Popsicles"
 date: 2024-09-01T09:41:00
 category: healthy-desserts
+types: ["Frozen Treats"]
 description: "Lately I've loved adding matcha to lots of my recipes, like matcha lattes, smoothies and desserts. I came up with these popsicles and we loved them!"
 image: "/images/uploads/matcha-popsicles.jpg"
 image_position: "50% 42%"

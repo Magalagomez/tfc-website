@@ -2,6 +2,7 @@
 title: "Healthy Pumpkin Pie"
 date: 2023-10-16T08:17:00
 category: healthy-desserts
+types: ["Pies & Tarts"]
 description: "I couldn't skip sharing a pumpkin pie recipe this season, and I loved this one because it has no gluten or refined sugar."
 image: "/images/uploads/healthy-pumpkin-pie.jpg"
 image_position: "50% 37%"

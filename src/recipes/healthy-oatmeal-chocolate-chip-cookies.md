@@ -2,6 +2,7 @@
 title: "Healthy Oatmeal Chocolate Chip Cookies"
 date: 2024-03-26T09:48:00
 category: healthy-desserts
+types: ["Cookies"]
 description: "I've made so many healthy oatmeal cookie recipes, but this is the one I always come back to! I made them for my birthday in January and baked them again recently for my dad."
 image: "/images/uploads/healthy-oatmeal-chocolate-chip-cookies.jpg"
 image_alt: "Healthy Oatmeal Chocolate Chip Cookies"

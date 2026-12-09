@@ -2,6 +2,7 @@
 title: "Pumpkin Protein Waffles"
 date: 2024-10-26T10:28:00
 category: breakfast
+types: ["Pancakes & Waffles"]
 description: "I've been experimenting a lot with pumpkin purée this fall, and these waffles with Baitz protein turned out amazing. They're a great breakfast option."
 image: "/images/uploads/pumpkin-protein-waffles.jpg"
 image_alt: "Pumpkin Protein Waffles"

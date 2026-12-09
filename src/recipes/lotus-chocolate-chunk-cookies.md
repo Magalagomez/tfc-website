@@ -2,6 +2,7 @@
 title: "Lotus Chocolate Chunk Cookies"
 date: 2024-02-07T18:01:00
 category: desserts
+types: ["Cookies"]
 description: "Brown butter cookies with Lotus Biscoff spread, chocolate chunks and Biscoff cookie pieces."
 image: "/images/uploads/lotus-chocolate-chunk-cookies.jpg"
 image_alt: "Lotus Chocolate Chunk Cookies"

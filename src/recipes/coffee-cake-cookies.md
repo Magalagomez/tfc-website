@@ -2,6 +2,7 @@
 title: "Coffee Cake Cookies"
 date: 2024-09-28T13:42:00
 category: desserts
+types: ["Cookies"]
 description: "Why choose between a coffee cake and a cookie when you can have both? The time of year when all I crave is fall flavors is starting, and this Crumbl-style recipe is the best way to kick off fall."
 image: "/images/uploads/coffee-cake-cookies.jpg"
 image_alt: "Coffee Cake Cookies"

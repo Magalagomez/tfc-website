@@ -2,6 +2,7 @@
 title: "Healthy(er) Donuts"
 date: 2023-07-02T13:05:00
 category: healthy-desserts
+types: ["Cakes & Breads"]
 description: "These donuts are keto, paleo, gluten-free and dairy-free. When my friends have birthdays I like to give them a little something, often something I cooked. I made these for a friend and loved them!"
 image: "/images/uploads/healthier-donuts.jpg"
 image_alt: "Healthy(er) Donuts"

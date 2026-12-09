@@ -2,6 +2,7 @@
 title: "Protein Açaí Berry Bowl"
 date: 2023-03-01T09:24:00
 category: breakfast
+types: ["Smoothie Bowls"]
 description: "If you don't love sweet açaí bowls, this one is perfect for you!"
 image: "/images/uploads/protein-acai-berry-bowl.jpg"
 image_alt: "Protein Açaí Berry Bowl"

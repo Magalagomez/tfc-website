@@ -2,6 +2,7 @@
 title: "Almond Butter Banana Toast"
 date: 2023-03-17T09:30:00
 category: breakfast
+types: ["Toasts"]
 description: "My favorite bread for toast is sourdough, and with almond butter and banana it's the perfect combination!"
 image: "/images/uploads/almond-butter-banana-toast.jpg"
 image_position: "50% 37%"

@@ -2,6 +2,7 @@
 title: "Healthy Waffles"
 date: 2023-02-03T10:19:00
 category: breakfast
+types: ["Pancakes & Waffles"]
 description: "I love having these waffles for breakfast because you can change them up every time with different toppings, or add cacao powder to the batter to make them chocolate. But this is my classic recipe."
 image: "/images/uploads/healthy-waffles.jpg"
 image_alt: "Healthy Waffles"

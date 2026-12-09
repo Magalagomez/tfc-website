@@ -2,6 +2,7 @@
 title: "Tahini Blondies"
 date: 2023-03-10T09:05:00
 category: healthy-desserts
+types: ["Brownies & Bars"]
 description: "I entered this recipe in a healthy cooking contest and made it to the final, so I promise you it's really good!"
 image: "/images/uploads/tahini-blondies.jpg"
 image_position: "60% 69%"

@@ -2,6 +2,7 @@
 title: "Coconut Cake"
 date: 2024-01-22T12:10:00
 category: desserts
+types: ["Cakes"]
 description: "This Saturday I hosted a breakfast to celebrate my birthday, and of course I had to make the cake! I made a coconut cake and my friends loved it."
 image: "/images/uploads/coconut-cake.jpg"
 image_position: "50% 58%"

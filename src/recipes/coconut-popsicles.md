@@ -2,6 +2,7 @@
 title: "Coconut Popsicles"
 date: 2023-07-25T08:57:00
 category: healthy-desserts
+types: ["Frozen Treats"]
 description: "There's nothing more refreshing in this heat than these coconut popsicles! Keep them in your freezer all summer for whenever you're craving one."
 image: "/images/uploads/coconut-popsicles.jpg"
 image_alt: "Coconut Popsicles"

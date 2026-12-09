@@ -2,6 +2,7 @@
 title: "Strawberry Smoothie Bowl"
 date: 2023-02-14T11:46:00
 category: breakfast
+types: ["Smoothie Bowls"]
 description: "You'll notice I like smoothie bowls much more than smoothies! I enjoy eating them with a spoon so much more, plus you can add different toppings."
 image: "/images/uploads/strawberry-smoothie-bowl.jpg"
 image_alt: "Strawberry Smoothie Bowl"

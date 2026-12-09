@@ -2,6 +2,7 @@
 title: "Apple Pie Oatmeal"
 date: 2023-04-07T11:53:00
 category: breakfast
+types: ["Oatmeal"]
 description: "Since I start class at 7am every day, the days I have time to make breakfast are priceless. This oatmeal is perfect when you want something warm and comforting."
 image: "/images/uploads/apple-pie-oatmeal.jpg"
 image_position: "50% 42%"

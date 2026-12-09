@@ -2,6 +2,7 @@
 title: "Healthy(er) Chocolate Chip Pecan Cookies"
 date: 2023-03-06T09:00:00
 category: healthy-desserts
+types: ["Cookies"]
 description: "Since I love everything sweet, I like having healthy snacks on hand for the afternoon or for dessert!"
 image: "/images/uploads/healthier-chocolate-chip-pecan-cookies-photo.jpg"
 image_alt: "Healthy(er) Chocolate Chip Pecan Cookies"

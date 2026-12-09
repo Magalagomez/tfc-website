@@ -2,6 +2,7 @@
 title: "Protein Chocolate Lava Cake"
 date: 2025-05-17T12:37:00
 category: healthy-desserts
+types: ["Cakes & Breads"]
 description: "I love making slightly healthier alternatives, like this lava cake made with Baitz Complete Cacao protein! I loved it for a sweet but balanced breakfast."
 image: "/images/uploads/protein-chocolate-lava-cake.jpg"
 image_position: "50% 57%"

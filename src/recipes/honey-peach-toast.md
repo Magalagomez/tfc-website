@@ -2,6 +2,7 @@
 title: "Honey Roasted Peach Toast"
 date: 2023-04-12T08:50:00
 category: breakfast
+types: ["Toasts"]
 description: "This idea is different from the toasts I usually make, and it became one of my favorites. I loved making it with Dave's Killer Bread Good Seed."
 image: "/images/uploads/honey-peach-toast-photo.jpg"
 image_position: "50% 43%"

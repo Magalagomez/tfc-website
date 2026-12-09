@@ -2,6 +2,7 @@
 title: "Linzer Cookies"
 date: 2023-12-24T11:50:00
 category: desserts
+types: ["Cookies"]
 description: "Every Christmas I make lots of holiday recipes… but this Christmas was different. Lots of work and plans kept me out of the kitchen, but yesterday I made time to do what I love most: cook and share it with others."
 image: "/images/uploads/linzer-cookies.jpg"
 image_position: "50% 58%"

@@ -2,6 +2,7 @@
 title: "Creamy Overnight Oats"
 date: 2023-08-22T08:31:00
 category: breakfast
+types: ["Oatmeal"]
 description: "If you're like me and sometimes don't even have time to make a smoothie in the morning, this recipe is for you. Make it the night before and in the morning just take it out of the fridge and you're ready!"
 image: "/images/uploads/creamy-overnight-oats-photo.jpg"
 image_alt: "Creamy Overnight Oats"

@@ -2,6 +2,7 @@
 title: "Alfajor Cake"
 date: 2025-02-16T16:51:00
 category: desserts
+types: ["Cakes"]
 description: "From a simple alfajor cookie to a spectacular cake. That's why I love being creative in the kitchen!"
 image: "/images/uploads/alfajor-cake.jpg"
 image_position: "50% 27%"

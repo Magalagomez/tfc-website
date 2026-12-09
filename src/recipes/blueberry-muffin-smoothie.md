@@ -2,6 +2,7 @@
 title: "Blueberry Muffin Smoothie"
 date: 2023-07-09T08:55:00
 category: breakfast
+types: ["Smoothies"]
 description: "I usually like to switch up my breakfasts. I don't like having the same thing two days in a row… but this smoothie has been the exception. It's been my go-to for the last few months and has become one of my favorite breakfasts."
 image: "/images/uploads/blueberry-muffin-smoothie.jpg"
 image_position: "70% 35%"

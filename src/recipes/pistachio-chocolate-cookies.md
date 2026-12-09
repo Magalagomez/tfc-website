@@ -2,6 +2,7 @@
 title: "Pistachio-Stuffed Chocolate Chunk Cookies"
 date: 2025-01-25T16:17:00
 category: desserts
+types: ["Cookies"]
 description: "Pistachio has been my obsession lately, and I've experimented with lots of recipes, from milk and breakfasts to these incredible cookies!"
 image: "/images/uploads/pistachio-chocolate-cookies.jpg"
 image_position: "50% 46%"

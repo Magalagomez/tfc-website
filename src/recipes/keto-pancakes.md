@@ -2,6 +2,7 @@
 title: "Keto Pancakes"
 date: 2023-06-11T12:42:00
 category: breakfast
+types: ["Pancakes & Waffles"]
 description: "You only need 5 ingredients to make these fluffy and delicious keto pancakes!"
 image: "/images/uploads/keto-pancakes.jpg"
 image_position: "50% 37%"

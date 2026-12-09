@@ -2,6 +2,7 @@
 title: "Healthy(er) German Brownies"
 date: 2023-10-29T09:00:00
 category: healthy-desserts
+types: ["Brownies & Bars"]
 description: "With this recipe I'll show you how to level up boxed brownies with a delicious paleo German frosting! I used Eterea brownie mix, which I loved because it's plant-based, vegan, gluten-free and free of refined sugar."
 image: "/images/uploads/healthier-german-brownies-photo.jpg"
 image_position: "50% 43%"

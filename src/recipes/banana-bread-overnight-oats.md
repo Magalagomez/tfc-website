@@ -2,6 +2,7 @@
 title: "Banana Bread Overnight Oats"
 date: 2026-12-08
 category: breakfast
+types: ["Oatmeal"]
 description: "My favorite overnight oats recipe! I love having breakfast ready in the fridge, especially on busy mornings when I’m on the go."
 image: "/images/uploads/banana-bread-overnight-oats.jpg"
 image_position: "40% 58%"

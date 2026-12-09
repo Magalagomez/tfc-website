@@ -2,6 +2,7 @@
 title: Red Velvet Cupcakes
 date: 2023-02-21
 category: desserts
+types: ["Cupcakes"]
 description: >-
   These cupcakes taste exactly like the ones I used to buy all the time when I
   went away to study to UC Berkeley. Super moist, with a soft, delicious cream

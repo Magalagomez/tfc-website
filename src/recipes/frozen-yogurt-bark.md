@@ -2,6 +2,7 @@
 title: "Frozen Yogurt Bark"
 date: 2023-05-07T10:07:00
 category: healthy-desserts
+types: ["Frozen Treats"]
 description: "Simple and quick to make, with Berry Nuts clusters, this yogurt bark is the perfect snack for hot days."
 image: "/images/uploads/frozen-yogurt-bark.jpg"
 image_alt: "Frozen Yogurt Bark"

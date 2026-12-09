@@ -32,6 +32,26 @@ content:
             - { value: lunch-and-dinners, label: Lunch and Dinners }
             - { value: healthy-desserts, label: Healthy Desserts }
             - { value: desserts, label: Desserts }
+      - name: types
+        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts. Desserts: Cookies, Cupcakes, Brownies, Cakes. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: "Smoothies", label: "Smoothies" }
+            - { value: "Oatmeal", label: "Oatmeal" }
+            - { value: "Pancakes & Waffles", label: "Pancakes & Waffles" }
+            - { value: "Smoothie Bowls", label: "Smoothie Bowls" }
+            - { value: "Toasts", label: "Toasts" }
+            - { value: "Cookies", label: "Cookies" }
+            - { value: "Cupcakes", label: "Cupcakes" }
+            - { value: "Brownies", label: "Brownies" }
+            - { value: "Cakes", label: "Cakes" }
+            - { value: "Brownies & Bars", label: "Brownies & Bars" }
+            - { value: "Cakes & Breads", label: "Cakes & Breads" }
+            - { value: "Pies & Tarts", label: "Pies & Tarts" }
+            - { value: "Bites & Truffles", label: "Bites & Truffles" }
+            - { value: "Frozen Treats", label: "Frozen Treats" }
       - { name: description, label: Short description (1 or 2 sentences), type: text }
       - { name: image, label: Main photo, type: image }
       - { name: image_alt, label: Photo description (for accessibility), type: string }

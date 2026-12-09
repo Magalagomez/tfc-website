@@ -2,6 +2,7 @@
 title: "Coconut Porridge"
 date: 2023-12-07T14:37:00
 category: breakfast
+types: ["Oatmeal"]
 description: "A creamy, cozy coconut oatmeal for slow mornings."
 image: "/images/uploads/coconut-porridge.jpg"
 image_alt: "Coconut Porridge"

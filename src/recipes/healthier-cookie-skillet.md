@@ -2,6 +2,7 @@
 title: "Healthy(er) Cookie Skillet"
 date: 2024-08-04T11:36:00
 category: healthy-desserts
+types: ["Cookies"]
 description: "If you love making cookies too, every once in a while you can switch it up with this cookie skillet, especially as a dessert in the middle of the table to share with your partner, friends or family."
 image: "/images/uploads/healthier-cookie-skillet.jpg"
 image_alt: "Healthy(er) Cookie Skillet"

@@ -2,6 +2,7 @@
 title: "Peanut Butter Banana Nice Cream"
 date: 2023-06-15T08:13:00
 category: healthy-desserts
+types: ["Frozen Treats"]
 description: "The perfect snack, dessert or breakfast for these hot days. Enjoy your banana nice cream with your favorite Baitz!"
 image: "/images/uploads/peanut-butter-banana-nicecream.jpg"
 image_position: "50% 74%"

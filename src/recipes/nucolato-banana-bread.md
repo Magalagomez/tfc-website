@@ -2,6 +2,7 @@
 title: "Hazelnut Swirl Banana Bread with Nucolato"
 date: 2023-03-02T09:00:00
 category: healthy-desserts
+types: ["Cakes & Breads"]
 description: "I've always loved banana bread, but with hazelnut spread even more! It's the perfect combination!"
 image: "/images/uploads/nucolato-banana-bread-photo.jpg"
 image_position: "50% 43%"

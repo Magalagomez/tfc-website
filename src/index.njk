@@ -17,7 +17,7 @@ permalink: /
       </form>
       <p class="popular"><strong>Popular:</strong>
         <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=30">Under 30 min</a>
-        <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?diet=Vegetarian">Vegetarian</a>
+        <a class="chip chip-sm" href="{{ '/categories/breakfast/' | rel }}?type=Smoothies">Smoothies</a>
         <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?difficulty=Easy">Easy</a>
       </p>
     </div>
@@ -36,7 +36,7 @@ permalink: /
 
 <section class="wrap section">
   <div class="section-head">
-    <div><h2 class="h2">Browse by category</h2><p class="muted">Pick a meal, then filter by time or diet.</p></div>
+    <div><h2 class="h2">Browse by category</h2><p class="muted">Pick a meal, then filter by time or type.</p></div>
     <a class="see-all" href="{{ '/recipes/' | rel }}">See all recipes</a>
   </div>
   {% include "category-circles.njk" %}
@@ -44,10 +44,13 @@ permalink: /
 
 <section class="strip">
   <div class="wrap strip-row">
-    <strong>Short on time? Filter by:</strong>
+    <strong>Quick picks:</strong>
     <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=15">Under 15 min</a>
     <a class="chip chip-sm" href="{{ '/recipes/' | rel }}?time=30">Under 30 min</a>
-    {% for d in filters.diet %}<a class="chip chip-sm" href="{{ '/recipes/' | rel }}?diet={{ d | urlencode }}">{{ d }}</a>{% endfor %}
+    <a class="chip chip-sm" href="{{ '/categories/breakfast/' | rel }}?type=Oatmeal">Oatmeal</a>
+    <a class="chip chip-sm" href="{{ '/categories/breakfast/' | rel }}?type={{ 'Pancakes & Waffles' | urlencode }}">Pancakes &amp; Waffles</a>
+    <a class="chip chip-sm" href="{{ '/categories/desserts/' | rel }}?type=Cookies">Cookies</a>
+    <a class="chip chip-sm" href="{{ '/categories/healthy-desserts/' | rel }}?type={{ 'Brownies & Bars' | urlencode }}">Healthy brownies &amp; bars</a>
   </div>
 </section>
 

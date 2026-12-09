@@ -2,6 +2,7 @@
 title: "Brownie Batter Smoothie"
 date: 2023-10-17T08:59:00
 category: breakfast
+types: ["Smoothies"]
 description: "In case you didn't know, Baitz launched vegan proteins that are now my breakfast every morning! This smoothie literally tastes like brownie batter. If you like a sweet but healthy breakfast, you'll love it."
 image: "/images/uploads/brownie-batter-smoothie.jpg"
 image_position: "50% 61%"

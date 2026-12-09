@@ -2,6 +2,7 @@
 title: "Classic French Toast"
 date: 2023-07-26T09:38:00
 category: breakfast
+types: ["Toasts"]
 description: "Don't know what to have for breakfast? Make this French toast. It's my go-to when I run out of ideas because it's super easy, healthy and delicious! I love using any of the healthy bread options from Hygeia."
 image: "/images/uploads/classic-french-toast.jpg"
 image_position: "50% 43%"

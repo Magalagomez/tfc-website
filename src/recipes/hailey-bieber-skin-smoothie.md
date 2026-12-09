@@ -2,6 +2,7 @@
 title: "Hailey Bieber Skin Smoothie"
 date: 2023-04-20T10:01:00
 category: breakfast
+types: ["Smoothies"]
 description: "This smoothie became really popular as Hailey Bieber's collaboration with Erewhon. It's a great pre- or post-workout idea!"
 image: "/images/uploads/hailey-bieber-skin-smoothie.jpg"
 image_position: "50% 43%"

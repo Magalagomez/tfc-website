@@ -2,6 +2,7 @@
 title: "Chocolate Banana Overnight Oats"
 date: 2023-01-27T10:54:00
 category: breakfast
+types: ["Oatmeal"]
 description: "My go-to breakfast when I know I won't have time to make breakfast in the morning."
 image: "/images/uploads/chocolate-banana-overnight-oats.jpg"
 image_position: "55% 50%"

@@ -2,6 +2,7 @@
 title: "Healthy(er) Snickers Bars"
 date: 2023-09-06T08:17:00
 category: healthy-desserts
+types: ["Brownies & Bars"]
 description: "I've seen Snickers date bark everywhere, but I'm of the mindset that I'd rather put in a little more time and have it look like a real Snickers."
 image: "/images/uploads/healthier-snickers-bars-photo.jpg"
 image_alt: "Healthy(er) Snickers Bars"

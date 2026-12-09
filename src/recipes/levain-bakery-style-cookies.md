@@ -2,6 +2,7 @@
 title: "Levain Bakery-Style Cookies"
 date: 2023-06-04T18:07:00
 category: desserts
+types: ["Cookies"]
 description: "If you're a fan of the super famous Levain Bakery cookies in New York, you have to make these. They turn out identical: chunky and delicious."
 image: "/images/uploads/levain-bakery-style-cookies-photo.jpg"
 image_alt: "Levain Bakery-Style Cookies"

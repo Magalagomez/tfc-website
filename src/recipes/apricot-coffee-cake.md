@@ -2,6 +2,7 @@
 title: "Apricot Coffee Cake"
 date: 2023-05-09T09:55:00
 category: desserts
+types: ["Cakes"]
 description: "This has been one of my favorite recipes from my intensive pastry course. I never imagined a coffee cake with apricot, but the combination is unreal. You can swap it for any other fruit, or leave out the apricot for a simple coffee cake."
 image: "/images/uploads/apricot-coffee-cake.jpg"
 image_position: "40% 42%"

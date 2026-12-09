@@ -2,6 +2,7 @@
 title: "Gingerbread Cupcakes"
 date: 2024-12-17T16:46:00
 category: desserts
+types: ["Cupcakes"]
 description: "Last year I didn't think to bake anything for my coworkers and ended up giving them last-minute buñuelos… this year I planned ahead and made these gingerbread cupcakes that look so cute and taste like Christmas!"
 image: "/images/uploads/gingerbread-cupcakes.jpg"
 image_position: "50% 58%"

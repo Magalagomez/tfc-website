@@ -2,6 +2,7 @@
 title: "Nucolato Brownies"
 date: 2023-06-18T10:27:00
 category: desserts
+types: ["Brownies"]
 description: "Happy Father's Day! If you don't have a gift yet for your dad, father-in-law or grandpa, you have to make these unreal brownies with Nucolato! They're fudgy, chewy and delicious."
 image: "/images/uploads/nucolato-brownies-photo.jpg"
 image_position: "50% 37%"

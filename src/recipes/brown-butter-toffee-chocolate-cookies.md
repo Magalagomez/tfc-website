@@ -2,6 +2,7 @@
 title: Brown Butter Toffee Chocolate Chunk
 date: 2023-01-20
 category: desserts
+types: ["Cookies"]
 description: >-
   I can't imagine a more perfect combination: toffee, brown butter and chocolate
   in a soft cookie. The first time I made these cookies I was blown away by the

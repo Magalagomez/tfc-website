@@ -2,6 +2,7 @@
 title: "Super Green Smoothie"
 date: 2023-05-25T11:15:00
 category: breakfast
+types: ["Smoothies"]
 description: "This super green, creamy smoothie will help you start the day the best way!"
 image: "/images/uploads/super-green-smoothie.jpg"
 image_alt: "Super Green Smoothie"

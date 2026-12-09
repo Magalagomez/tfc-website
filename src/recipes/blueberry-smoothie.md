@@ -2,6 +2,7 @@
 title: "Blueberry Smoothie"
 date: 2023-02-07T10:28:00
 category: breakfast
+types: ["Smoothies"]
 description: "When I want a light but delicious breakfast, I make this smoothie!"
 image: "/images/uploads/blueberry-smoothie.jpg"
 image_position: "50% 17%"

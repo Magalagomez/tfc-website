@@ -2,6 +2,7 @@
 title: "Gingerbread Cookies"
 date: 2024-12-16T23:01:00
 category: desserts
+types: ["Cookies"]
 description: "During the holidays there's nothing better than baking treats that make your whole house smell like Christmas! These gingerbread cookies are perfect with coffee, for a Christmas dinner, or even as gifts for your loved ones."
 image: "/images/uploads/gingerbread-cookies.jpg"
 image_position: "50% 24%"

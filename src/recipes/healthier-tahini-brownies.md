@@ -2,6 +2,7 @@
 title: "Healthy(er) Tahini Brownies"
 date: 2024-08-18T17:34:00
 category: healthy-desserts
+types: ["Brownies & Bars"]
 description: "These brownies have the perfect chewy texture, and you'd never imagine they're gluten-free and made with ingredients that are better for you."
 image: "/images/uploads/healthier-tahini-brownies.jpg"
 image_position: "50% 43%"

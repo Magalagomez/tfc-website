@@ -2,6 +2,7 @@
 title: "Brown Butter Chocolate Chunk Cookies"
 date: 2026-12-08T12:00:00
 category: desserts
+types: ["Cookies"]
 description: "The last time I hosted my Wednesday get-together, I made these cookies for my friends and every single one of them asked me for the recipe because they loved them. Here it is so you can make them too, for your own get-togethers or any occasion."
 image: "/images/uploads/brown-butter-chocolate-chunk-cookies.jpg"
 image_alt: "Brown butter chocolate chunk cookies with flaky sea salt, one broken in half"

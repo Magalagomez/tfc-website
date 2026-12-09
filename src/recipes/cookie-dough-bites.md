@@ -2,6 +2,7 @@
 title: "Cookie Dough Bites"
 date: 2023-01-29T11:46:00
 category: healthy-desserts
+types: ["Bites & Truffles"]
 description: "The perfect snack for that afternoon craving for something sweet but healthy."
 image: "/images/uploads/cookie-dough-bites.jpg"
 image_position: "40% 58%"

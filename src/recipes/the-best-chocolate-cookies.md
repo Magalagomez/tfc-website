@@ -2,6 +2,7 @@
 title: "The Best Chocolate Cookies"
 date: 2023-03-26T14:38:00
 category: desserts
+types: ["Cookies"]
 description: "The first time I made these cookies I shared them with my friends, and one of them cried because they were so good. I'm not exaggerating."
 image: "/images/uploads/the-best-chocolate-cookies-photo.jpg"
 image_alt: "The Best Chocolate Cookies"

@@ -2,6 +2,7 @@
 title: "Taro Smoothie"
 date: 2024-01-13T10:43:00
 category: breakfast
+types: ["Smoothies"]
 description: "I usually have a smoothie every day, and so I don't get tired of it I like to switch up the flavor. I loved discovering the taro protein from Bio Health Store for my weekly smoothies."
 image: "/images/uploads/taro-smoothie-photo.jpg"
 image_position: "50% 34%"

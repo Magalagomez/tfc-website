@@ -2,6 +2,7 @@
 title: "The Best Açaí Bowl"
 date: 2023-01-31T11:33:00
 category: breakfast
+types: ["Smoothie Bowls"]
 description: "I've spent years perfecting my açaí bowl recipe, and after trying açaí in different places around the world (and almost every one in Monterrey), I finally got to the best one. You don't have to go far: the best açaí can be made at home."
 image: "/images/uploads/the-best-acai-bowl.jpg"
 image_position: "60% 50%"

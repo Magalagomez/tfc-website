@@ -2,6 +2,7 @@
 title: "Whipped Feta and Fig Toast"
 date: 2023-11-14T08:12:00
 category: breakfast
+types: ["Toasts"]
 description: "Level up your toast Tuesday with this feta, fig, honey and pistachio toast. When I took the first bite I thought, \"this is one of the most delicious things I've ever tried.\""
 image: "/images/uploads/whipped-feta-fig-toast-photo.jpg"
 image_position: "50% 57%"

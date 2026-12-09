@@ -2,6 +2,7 @@
 title: "No-Bake Mango Cheesecake"
 date: 2023-03-15T10:21:00
 category: desserts
+types: ["Cakes"]
 description: "This recipe is inspired by the delicious cheesecake at Gallo 71. I can't go to that restaurant without ordering it. It's a sure thing."
 image: "/images/uploads/mango-cheesecake.jpg"
 image_alt: "No-Bake Mango Cheesecake"

@@ -2,6 +2,7 @@
 title: "Chocolate Chip Baked Oats"
 date: 2023-11-15T08:29:00
 category: breakfast
+types: ["Oatmeal"]
 description: "I perfected this recipe a lot to get to the only baked oats recipe you'll ever need! Baitz protein has bake-stable probiotics, meaning the protein keeps its properties when heated, which makes it great for pancakes, waffles, desserts and more."
 image: "/images/uploads/chocolate-chip-baked-oats-photo.jpg"
 image_position: "50% 37%"

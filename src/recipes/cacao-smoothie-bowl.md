@@ -2,6 +2,7 @@
 title: "Cacao Smoothie Bowl"
 date: 2023-04-01T12:47:00
 category: breakfast
+types: ["Smoothie Bowls"]
 description: "Tastes just like dessert for breakfast!"
 image: "/images/uploads/cacao-smoothie-bowl.jpg"
 image_position: "50% 53%"

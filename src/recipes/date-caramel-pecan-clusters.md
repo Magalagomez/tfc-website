@@ -2,6 +2,7 @@
 title: "Date Caramel Pecan Clusters"
 date: 2024-06-04T15:00:00
 category: healthy-desserts
+types: ["Bites & Truffles"]
 description: "Does anyone else need to have healthy desserts on hand at all times? If so, these date caramel pecan clusters are perfect to keep in the freezer."
 image: "/images/uploads/date-caramel-pecan-clusters.jpg"
 image_alt: "Date Caramel Pecan Clusters"

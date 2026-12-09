@@ -1,9 +1,60 @@
 {
   "time": [
-    { "value": "15", "label": "Under 15 min" },
-    { "value": "30", "label": "Under 30 min" },
-    { "value": "60", "label": "Under 1 hour" }
+    {
+      "value": "15",
+      "label": "Under 15 min"
+    },
+    {
+      "value": "30",
+      "label": "Under 30 min"
+    },
+    {
+      "value": "60",
+      "label": "Under 1 hour"
+    }
   ],
-  "diet": ["Vegetarian", "Vegan", "Gluten-free", "Dairy-free", "High protein"],
-  "difficulty": ["Easy", "Medium", "Advanced"]
+  "difficulty": [
+    "Easy",
+    "Medium",
+    "Advanced"
+  ],
+  "types": {
+    "breakfast": [
+      "Smoothies",
+      "Oatmeal",
+      "Pancakes & Waffles",
+      "Smoothie Bowls",
+      "Toasts"
+    ],
+    "desserts": [
+      "Cookies",
+      "Cupcakes",
+      "Brownies",
+      "Cakes"
+    ],
+    "healthy-desserts": [
+      "Cookies",
+      "Brownies & Bars",
+      "Cakes & Breads",
+      "Pies & Tarts",
+      "Bites & Truffles",
+      "Frozen Treats"
+    ],
+    "all": [
+      "Smoothies",
+      "Oatmeal",
+      "Pancakes & Waffles",
+      "Smoothie Bowls",
+      "Toasts",
+      "Cookies",
+      "Cupcakes",
+      "Brownies",
+      "Cakes",
+      "Brownies & Bars",
+      "Cakes & Breads",
+      "Pies & Tarts",
+      "Bites & Truffles",
+      "Frozen Treats"
+    ]
+  }
 }
