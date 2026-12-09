@@ -3,8 +3,7 @@ title: "Raspberry White Chocolate Cookies"
 date: 2024-01-14T16:04:00
 category: desserts
 description: "Lio Life freeze-dried fruit goes through a low-temperature dehydration process that turns its water content from ice to vapor, making it last longer. I love eating it as a snack, but this time I decided to add it to these cookies."
-image: "/images/uploads/raspberry-white-chocolate-cookies.jpg"
-image_position: "50% 43%"
+image: "/images/uploads/raspberry-white-chocolate-cookies-photo.jpg"
 image_alt: "Raspberry White Chocolate Cookies"
 prep_time: 15
 cook_time: 10

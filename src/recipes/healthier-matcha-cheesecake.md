@@ -3,8 +3,7 @@ title: "Healthy(er) Matcha Cheesecake"
 date: 2023-12-10T11:32:00
 category: healthy-desserts
 description: "I recently went to Chihuahua and a friend recommended Bio Health Store for their delicious ice cream. Besides the ice cream, I loved all the healthy products they sell, like the organic Japanese matcha I used for this cheesecake!"
-image: "/images/uploads/healthier-matcha-cheesecake.jpg"
-image_position: "50% 28%"
+image: "/images/uploads/healthier-matcha-cheesecake-photo.jpg"
 image_alt: "Healthy(er) Matcha Cheesecake"
 prep_time: 30
 cook_time: 10

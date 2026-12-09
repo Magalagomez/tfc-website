@@ -3,7 +3,8 @@ title: "Pan de Muerto"
 date: 2023-10-22T14:10:00
 category: desserts
 description: "If you haven't enjoyed a traditional pan de muerto this month, there's still time to make this recipe. You're going to love it."
-image: "/images/uploads/pan-de-muerto.jpg"
+image: "/images/uploads/pan-de-muerto-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Pan de Muerto"
 prep_time: 90
 cook_time: 15
