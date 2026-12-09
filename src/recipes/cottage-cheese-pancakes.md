@@ -4,7 +4,8 @@ date: 2024-09-08T12:53:00
 category: breakfast
 types: ["Pancakes & Waffles"]
 description: "Cottage cheese is super trendy right now, and I spent several weekends making different cottage cheese pancake recipes to find the best one. My conclusion: the best one is the simplest, with ingredients you have at home and your favorite toppings."
-image: "/images/uploads/cottage-cheese-pancakes.jpg"
+image: "/images/uploads/cottage-cheese-pancakes-photo.jpg"
+image_position: "50% 57%"
 image_alt: "Cottage Cheese Pancakes"
 prep_time: 10
 cook_time: 15

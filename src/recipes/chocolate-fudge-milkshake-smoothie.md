@@ -4,7 +4,8 @@ date: 2024-11-24T12:01:00
 category: breakfast
 types: ["Smoothies"]
 description: "I love coming up with different smoothie combinations because it's my almost-daily breakfast. This smoothie with Baitz protein is inspired by the Sami Clarke x Erewhon Form Fuel Smoothie."
-image: "/images/uploads/chocolate-fudge-milkshake-smoothie.jpg"
+image: "/images/uploads/chocolate-fudge-milkshake-smoothie-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Chocolate Fudge Milkshake Smoothie"
 prep_time: 5
 cook_time: 

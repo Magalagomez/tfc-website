@@ -3,7 +3,7 @@ title: "Crispy Chickpeas"
 date: 2024-06-08T15:59:00
 category: appetizers
 description: "These crispy chickpeas are my favorite topping for adding crunch to any salad or bowl."
-image: "/images/uploads/crispy-chickpeas.jpg"
+image: "/images/uploads/crispy-chickpeas-photo.jpg"
 image_alt: "Crispy Chickpeas"
 prep_time: 5
 cook_time: 45
