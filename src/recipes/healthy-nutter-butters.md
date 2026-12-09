@@ -3,8 +3,8 @@ title: "Healthy Nutter Butters"
 date: 2023-08-20T09:08:00
 category: healthy-desserts
 description: "With only 3 ingredients you can make these delicious peanut butter cookies! They have no dairy, gluten or added sugar."
-image: "/images/uploads/healthy-nutter-butters.jpg"
-image_position: "50% 80%"
+image: "/images/uploads/healthy-nutter-butters-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Healthy Nutter Butters"
 prep_time: 15
 cook_time: 10

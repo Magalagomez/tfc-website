@@ -5,9 +5,9 @@ category: appetizers
 description: >-
   The star snack of every get-together! You'll surprise your guests with this
   super easy recipe. 
-image: /images/uploads/spicy-chip-ring.jpg
+image: "/images/uploads/spicy-chip-ring-photo.jpg"
+image_position: "50% 37%"
 image_alt: Spicy Chip Ring (Rosca de Papas)
-image_position: 50% 63%
 prep_time: 15
 cook_time: 5
 difficulty: Easy

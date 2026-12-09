@@ -3,8 +3,8 @@ title: "Brioche Hazelnut Muffins"
 date: 2023-10-01T09:13:00
 category: desserts
 description: "If you're a Nucolato fan like me, you have to make these muffins."
-image: "/images/uploads/brioche-hazelnut-muffins.jpg"
-image_position: "50% 37%"
+image: "/images/uploads/brioche-hazelnut-muffins-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Brioche Hazelnut Muffins"
 prep_time: 60
 cook_time: 30

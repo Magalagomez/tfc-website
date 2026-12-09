@@ -3,7 +3,8 @@ title: "Healthy(er) Chocolate Truffles"
 date: 2023-04-22T09:15:00
 category: healthy-desserts
 description: "Besides being super quick to make, these truffles are the perfect snack when you want something sweet. Nucolato hazelnut spread is a must!"
-image: "/images/uploads/healthier-chocolate-truffles.jpg"
+image: "/images/uploads/healthier-chocolate-truffles-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Healthy(er) Chocolate Truffles"
 prep_time: 20
 cook_time: 
