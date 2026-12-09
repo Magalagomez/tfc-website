@@ -62,6 +62,7 @@
       "Salad",
       "Soup",
       "Side Dish",
+      "Sandwich & Toast",
       "Cookies",
       "Cupcakes",
       "Brownies",
@@ -79,7 +80,8 @@
       "Main",
       "Salad",
       "Soup",
-      "Side Dish"
+      "Side Dish",
+      "Sandwich & Toast"
     ]
   },
   "protein": {

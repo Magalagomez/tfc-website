@@ -2,7 +2,7 @@
 title: "Joe and the Juice-Style Tunacado Sandwich"
 date: 2023-12-06T14:21:00
 category: lunch-and-dinners
-types: ["Main"]
+types: ["Sandwich & Toast"]
 protein: ["Fish & Seafood"]
 description: "The Joe and the Juice tunacado sandwich went viral on social media, and of course I couldn't miss trying it and sharing it with you!"
 image: "/images/uploads/tunacado-sandwich-photo.jpg"

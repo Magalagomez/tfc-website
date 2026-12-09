@@ -33,7 +33,7 @@ content:
             - { value: healthy-desserts, label: Healthy Desserts }
             - { value: desserts, label: Desserts }
       - name: types
-        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts, Chia Pudding, Granola, Eggs, Drinks. Lunch and Dinners: Main, Salad, Soup, Side Dish. Desserts: Cookies, Cupcakes, Brownies, Cakes, Pies, Breads & Pastries, Frozen Treats, Candy & Sweets. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
+        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts, Chia Pudding, Granola, Eggs, Drinks. Lunch and Dinners: Main, Salad, Soup, Side Dish, Sandwich & Toast. Desserts: Cookies, Cupcakes, Brownies, Cakes, Pies, Breads & Pastries, Frozen Treats, Candy & Sweets. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
         type: select
         options:
           multiple: true
@@ -51,6 +51,7 @@ content:
             - { value: "Salad", label: "Salad" }
             - { value: "Soup", label: "Soup" }
             - { value: "Side Dish", label: "Side Dish" }
+            - { value: "Sandwich & Toast", label: "Sandwich & Toast" }
             - { value: "Cookies", label: "Cookies" }
             - { value: "Cupcakes", label: "Cupcakes" }
             - { value: "Brownies", label: "Brownies" }
