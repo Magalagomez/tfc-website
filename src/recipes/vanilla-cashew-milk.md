@@ -4,7 +4,7 @@ date: 2024-02-04T10:32:00
 category: breakfast
 types: ["Drinks"]
 description: "After realizing how easy, quick and delicious it is to make milk at home, I'm never buying milk at the store again. Cashews are my favorite nut and this is easily the best milk I've tried. And the best part is you don't need to strain it with cheesecloth!"
-image: "/images/uploads/vanilla-cashew-milk.jpg"
+image: "/images/uploads/vanilla-cashew-milk-photo.jpg"
 image_position: "50% 39%"
 image_alt: "Vanilla Cashew Milk"
 prep_time: 5

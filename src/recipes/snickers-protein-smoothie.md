@@ -4,7 +4,8 @@ date: 2023-08-12T10:50:00
 category: breakfast
 types: ["Smoothies"]
 description: "This smoothie literally tastes like a Snickers bar, so when you're craving something sweet for breakfast but with real ingredients, you have to make it!"
-image: "/images/uploads/snickers-protein-smoothie.jpg"
+image: "/images/uploads/snickers-protein-smoothie-photo.jpg"
+image_position: "50% 28%"
 image_alt: "Snickers Protein Smoothie"
 prep_time: 5
 cook_time: 
