@@ -2,6 +2,8 @@
 title: "Avocado Pesto Pasta"
 date: 2023-02-01T21:55:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Vegetarian"]
 description: "This creamy avocado pesto pasta is a delicious vegan option that's ready in under 15 minutes!"
 image: "/images/uploads/avocado-pesto-pasta.jpg"
 image_position: "50% 46%"

@@ -2,6 +2,8 @@
 title: "Miso Glazed Salmon with Rosemary Potatoes and Garlic Mushrooms"
 date: 2023-11-19T14:15:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Fish & Seafood"]
 description: "A complete dinner: miso glazed salmon, crispy rosemary potatoes and garlic mushrooms. I used salmon from Coral Seafood Service."
 image: "/images/uploads/miso-salmon-rosemary-potatoes-garlic-mushrooms-photo.jpg"
 image_position: "50% 57%"

@@ -2,6 +2,8 @@
 title: "Fall Harvest Salad"
 date: 2023-11-05T11:01:00
 category: lunch-and-dinners
+types: ["Salad"]
+protein: ["Vegetarian"]
 description: "This kale, sweet potato, chickpea, apple, pumpkin seed and pistachio salad with an unreal maple dressing is the only salad you'll want to make this fall."
 image: "/images/uploads/fall-harvest-salad-photo.jpg"
 image_position: "50% 43%"

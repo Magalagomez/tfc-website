@@ -2,6 +2,8 @@
 title: "Baked Fish with Vegetables"
 date: 2023-02-16T11:23:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Fish & Seafood"]
 description: "We have this once a week at home, and I love it because besides being light, it's super delicious!"
 image: "/images/uploads/baked-fish-with-vegetables.jpg"
 image_alt: "Baked Fish with Vegetables"

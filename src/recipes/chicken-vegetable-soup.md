@@ -2,6 +2,8 @@
 title: "Chicken Vegetable Soup"
 date: 2023-02-02T11:56:00
 category: lunch-and-dinners
+types: ["Soup"]
+protein: ["Chicken"]
 description: "On these cold days, there's nothing I crave more than the chicken vegetable soup we make at home."
 image: "/images/uploads/chicken-vegetable-soup.jpg"
 image_alt: "Chicken Vegetable Soup"

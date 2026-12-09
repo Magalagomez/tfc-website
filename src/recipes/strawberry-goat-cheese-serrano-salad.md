@@ -2,6 +2,8 @@
 title: "Strawberry, Goat Cheese, Walnut and Serrano Ham Salad"
 date: 2023-04-25T20:08:00
 category: lunch-and-dinners
+types: ["Salad"]
+protein: ["Pork"]
 description: "This salad is sweet and fresh, great for spring and summer. You're going to love it!"
 image: "/images/uploads/strawberry-goat-cheese-serrano-salad.jpg"
 image_alt: "Strawberry, Goat Cheese, Walnut and Serrano Ham Salad"

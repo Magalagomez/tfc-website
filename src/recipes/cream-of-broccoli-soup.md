@@ -2,6 +2,8 @@
 title: "Cream of Broccoli Soup"
 date: 2023-03-08T10:00:00
 category: lunch-and-dinners
+types: ["Soup"]
+protein: ["Vegetarian"]
 description: "Another classic from home that we all love."
 image: "/images/uploads/cream-of-broccoli-soup.jpg"
 image_position: "60% 65%"

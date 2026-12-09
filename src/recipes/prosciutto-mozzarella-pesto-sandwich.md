@@ -2,6 +2,8 @@
 title: "Prosciutto Mozzarella Pesto Sandwich"
 date: 2023-06-14T11:24:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Pork"]
 description: "I'm almost sure there's no better sandwich combination. If you haven't tried it, you have to! It's actor Stanley Tucci's favorite."
 image: "/images/uploads/prosciutto-mozzarella-pesto-sandwich-photo.jpg"
 image_position: "50% 79%"

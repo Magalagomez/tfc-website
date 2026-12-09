@@ -27,7 +27,7 @@
   const q = (params.get("q") || "").trim().toLowerCase();
   document.querySelectorAll('input[name="q"]').forEach((i) => (i.value = params.get("q") || ""));
   params.getAll("time").forEach((v) => { const el = root.querySelector(`input[name="time"][value="${CSS.escape(v)}"]`); if (el) el.checked = true; });
-  ["type", "difficulty"].forEach((n) => params.getAll(n).forEach((v) => {
+  ["type", "protein", "difficulty"].forEach((n) => params.getAll(n).forEach((v) => {
     const el = root.querySelector(`input[name="${n}"][value="${CSS.escape(v)}"]`); if (el) el.checked = true;
   }));
 
@@ -37,6 +37,7 @@
     if (resetPage) shown = PAGE;
     const time = Number(checked("time")[0] || 0);
     const types = checked("type");
+    const proteins = checked("protein");
     const diffs = checked("difficulty");
     const words = q.split(/\s+/).filter(Boolean);
     const match = cards.filter((c) => {
@@ -44,6 +45,8 @@
       if (time && Number(d.time) > time) return false;
       const ct = d.types ? d.types.split("|") : [];
       if (types.length && !types.some((x) => ct.includes(x))) return false;
+      const cp = d.protein ? d.protein.split("|") : [];
+      if (proteins.length && !proteins.some((x) => cp.includes(x))) return false;
       if (diffs.length && !diffs.includes(d.difficulty)) return false;
       if (words.some((w) => !d.text.includes(w))) return false;
       return true;

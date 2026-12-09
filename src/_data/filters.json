@@ -58,6 +58,10 @@
       "Granola",
       "Eggs",
       "Drinks",
+      "Main",
+      "Salad",
+      "Soup",
+      "Side Dish",
       "Cookies",
       "Cupcakes",
       "Brownies",
@@ -70,6 +74,28 @@
       "Cakes & Breads",
       "Pies & Tarts",
       "Bites & Truffles"
+    ],
+    "lunch-and-dinners": [
+      "Main",
+      "Salad",
+      "Soup",
+      "Side Dish"
+    ]
+  },
+  "protein": {
+    "lunch-and-dinners": [
+      "Beef",
+      "Chicken",
+      "Pork",
+      "Fish & Seafood",
+      "Vegetarian"
+    ],
+    "all": [
+      "Beef",
+      "Chicken",
+      "Pork",
+      "Fish & Seafood",
+      "Vegetarian"
     ]
   }
 }

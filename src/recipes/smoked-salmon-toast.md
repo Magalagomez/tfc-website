@@ -2,6 +2,8 @@
 title: "Smoked Salmon Toast"
 date: 2023-01-28T12:41:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Fish & Seafood"]
 description: "When I really don't have time to make lunch or dinner but want something delicious, this is my go-to. It's nothing fancy, but here's the recipe."
 image: "/images/uploads/smoked-salmon-toast.jpg"
 image_position: "50% 58%"

@@ -2,6 +2,8 @@
 title: "Alfredo Mushroom Truffle Pasta"
 date: 2023-03-14T09:57:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Vegetarian"]
 description: "Truffle has one of the most unique and spectacular flavors there is. When I see a truffle dish at any restaurant I don't hesitate to order it, and I also really enjoy cooking with truffle, especially pasta!"
 image: "/images/uploads/alfredo-mushroom-truffle-pasta.jpg"
 image_alt: "Alfredo Mushroom Truffle Pasta"

@@ -2,6 +2,8 @@
 title: "Parmesan Roasted Broccoli"
 date: 2023-02-27T14:37:00
 category: lunch-and-dinners
+types: ["Side Dish"]
+protein: ["Vegetarian"]
 description: "I love serving my salads or any meal with vegetables, and this is a great option. It's very easy and quick."
 image: "/images/uploads/parmesan-roasted-broccoli.jpg"
 image_alt: "Parmesan Roasted Broccoli"

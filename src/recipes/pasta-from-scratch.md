@@ -2,6 +2,8 @@
 title: "Pasta from Scratch"
 date: 2023-01-18T13:22:00
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Vegetarian"]
 description: "A few years ago I gave my boyfriend a cooking class as a gift and we learned how to make delicious fresh pasta! It takes longer than boxed pasta, but if you have the time, it's worth it!"
 image: "/images/uploads/pasta-from-scratch.jpg"
 image_alt: "Pasta from Scratch"

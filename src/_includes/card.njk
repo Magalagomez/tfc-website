@@ -5,6 +5,7 @@
   data-category="{{ r.data.category }}"
   data-time="{{ r.data | totalTime }}"
   data-types="{{ (r.data.types or []) | join('|') }}"
+  data-protein="{{ (r.data.protein or []) | join('|') }}"
   data-difficulty="{{ r.data.difficulty }}"
   data-date="{{ r.date.toISOString() }}">
   <a class="card-link" href="{{ href }}">

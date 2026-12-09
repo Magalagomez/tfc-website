@@ -33,7 +33,7 @@ content:
             - { value: healthy-desserts, label: Healthy Desserts }
             - { value: desserts, label: Desserts }
       - name: types
-        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts, Chia Pudding, Granola, Eggs, Drinks. Desserts: Cookies, Cupcakes, Brownies, Cakes, Pies, Breads & Pastries, Frozen Treats, Candy & Sweets. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
+        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts, Chia Pudding, Granola, Eggs, Drinks. Lunch and Dinners: Main, Salad, Soup, Side Dish. Desserts: Cookies, Cupcakes, Brownies, Cakes, Pies, Breads & Pastries, Frozen Treats, Candy & Sweets. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
         type: select
         options:
           multiple: true
@@ -47,6 +47,10 @@ content:
             - { value: "Granola", label: "Granola" }
             - { value: "Eggs", label: "Eggs" }
             - { value: "Drinks", label: "Drinks" }
+            - { value: "Main", label: "Main" }
+            - { value: "Salad", label: "Salad" }
+            - { value: "Soup", label: "Soup" }
+            - { value: "Side Dish", label: "Side Dish" }
             - { value: "Cookies", label: "Cookies" }
             - { value: "Cupcakes", label: "Cupcakes" }
             - { value: "Brownies", label: "Brownies" }
@@ -59,6 +63,17 @@ content:
             - { value: "Cakes & Breads", label: "Cakes & Breads" }
             - { value: "Pies & Tarts", label: "Pies & Tarts" }
             - { value: "Bites & Truffles", label: "Bites & Truffles" }
+      - name: protein
+        label: "Protein (Lunch and Dinners only)"
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: "Beef", label: "Beef" }
+            - { value: "Chicken", label: "Chicken" }
+            - { value: "Pork", label: "Pork" }
+            - { value: "Fish & Seafood", label: "Fish & Seafood" }
+            - { value: "Vegetarian", label: "Vegetarian" }
       - { name: description, label: Short description (1 or 2 sentences), type: text }
       - { name: image, label: Main photo, type: image }
       - { name: image_alt, label: Photo description (for accessibility), type: string }

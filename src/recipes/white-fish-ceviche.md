@@ -2,6 +2,8 @@
 title: White Fish Ceviche
 date: 2023-01-19
 category: lunch-and-dinners
+types: ["Main"]
+protein: ["Fish & Seafood"]
 description: >-
   When I went to study in California, my roommate and I loved making ceviche
   because, besides being easy to make, it's healthy and delicious.

@@ -9,6 +9,10 @@
     {% if typeList.length %}<fieldset><legend>Type</legend>
       {% for d in typeList %}<label><input type="checkbox" name="type" value="{{ d }}"> {{ d }}</label>{% endfor %}
     </fieldset>{% endif %}
+    {% set proteinList = (filters.protein[cat.slug] if cat else filters.protein.all) or [] %}
+    {% if proteinList.length %}<fieldset><legend>Protein</legend>
+      {% for d in proteinList %}<label><input type="checkbox" name="protein" value="{{ d }}"> {{ d }}</label>{% endfor %}
+    </fieldset>{% endif %}
     <fieldset><legend>Difficulty</legend>
       {% for d in filters.difficulty %}<label><input type="checkbox" name="difficulty" value="{{ d }}"> {{ d }}</label>{% endfor %}
     </fieldset>
