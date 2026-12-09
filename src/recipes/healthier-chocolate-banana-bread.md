@@ -3,8 +3,8 @@ title: "Healthy(er) Chocolate Banana Bread"
 date: 2024-01-28T16:57:00
 category: healthy-desserts
 description: "This recipe reminds me so much of the pandemic, because it was the first recipe I made during quarantine. It's a chocolate banana bread I love as a grab-and-go breakfast with Morama peanut butter."
-image: "/images/uploads/healthier-chocolate-banana-bread.jpg"
-image_position: "50% 37%"
+image: "/images/uploads/healthier-chocolate-banana-bread-photo.jpg"
+image_position: "80% 50%"
 image_alt: "Healthy(er) Chocolate Banana Bread"
 prep_time: 10
 cook_time: 65
