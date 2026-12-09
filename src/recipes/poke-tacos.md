@@ -4,6 +4,7 @@ date: 2023-10-04T09:39:00
 category: lunch-and-dinners
 description: "If you love poke, you have to try these Poke Tacos made with top-quality tuna from Coral Seafood Service. They'll become your favorite lunch or dinner!"
 image: "/images/uploads/poke-tacos.jpg"
+image_position: "50% 43%"
 image_alt: "Poke Tacos"
 prep_time: 30
 cook_time: 20

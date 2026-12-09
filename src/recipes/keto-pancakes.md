@@ -4,6 +4,7 @@ date: 2023-06-11T12:42:00
 category: breakfast
 description: "You only need 5 ingredients to make these fluffy and delicious keto pancakes!"
 image: "/images/uploads/keto-pancakes.jpg"
+image_position: "50% 37%"
 image_alt: "Keto Pancakes"
 prep_time: 5
 cook_time: 15

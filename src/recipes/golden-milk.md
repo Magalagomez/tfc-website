@@ -4,6 +4,7 @@ date: 2025-10-16T12:47:00
 category: breakfast
 description: "I'd seen golden milk a lot, but I only recently decided to make it after learning about its anti-inflammatory and antioxidant benefits. It supports the immune system and helps digestion."
 image: "/images/uploads/golden-milk.jpg"
+image_position: "50% 37%"
 image_alt: "Golden Milk"
 prep_time: 2
 cook_time: 10

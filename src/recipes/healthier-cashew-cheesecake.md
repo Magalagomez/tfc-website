@@ -4,6 +4,7 @@ date: 2024-06-22T09:47:00
 category: healthy-desserts
 description: "The trick to making a dairy-free cheesecake is cashews. It may sound strange, but if you try it you'll be surprised! I decorated it with my favorite superfoods from Half and Half."
 image: "/images/uploads/healthier-cashew-cheesecake.jpg"
+image_position: "50% 43%"
 image_alt: "Healthy(er) Cashew Cheesecake"
 prep_time: 30
 cook_time: 

@@ -4,6 +4,7 @@ date: 2023-10-05T15:26:00
 category: healthy-desserts
 description: "If you have a tub of Greek yogurt in your fridge and don't know what to do with it, I have the perfect recipe! Make them during these last hot days!"
 image: "/images/uploads/chocolate-fudge-popsicles.jpg"
+image_position: "50% 42%"
 image_alt: "Chocolate Fudge Popsicles"
 prep_time: 5
 cook_time: 

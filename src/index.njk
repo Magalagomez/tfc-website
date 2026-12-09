@@ -23,7 +23,7 @@ permalink: /
     </div>
     {% if today %}
     <a class="today" href="{{ today.url | rel }}">
-      <div class="today-img">{% if today.data.image %}<img src="{{ today.data.image | rel }}" alt="{{ today.data.image_alt or today.data.title }}">{% else %}<span class="ph">✦</span>{% endif %}</div>
+      <div class="today-img">{% if today.data.image %}<img src="{{ today.data.image | rel }}"{% if today.data.image_position %} style="object-position: {{ today.data.image_position }}"{% endif %} alt="{{ today.data.image_alt or today.data.title }}">{% else %}<span class="ph">✦</span>{% endif %}</div>
       <div class="today-body">
         <span class="pill pill-dark">Today's recipe</span> <span class="pill">{{ today.data.category | catName(categories) }}</span>
         <h2 class="today-title">{{ today.data.title }}</h2>

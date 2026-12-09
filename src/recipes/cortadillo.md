@@ -4,6 +4,7 @@ date: 2023-05-24T11:24:00
 category: lunch-and-dinners
 description: "I love the food we make at home. This cortadillo is one of my favorites, super easy and delicious. Serve it with flame-warmed tortillas, chile piquín and rice!"
 image: "/images/uploads/cortadillo.jpg"
+image_position: "50% 42%"
 image_alt: "Cortadillo"
 prep_time: 10
 cook_time: 20

@@ -4,6 +4,7 @@ date: 2023-02-05T11:58:00
 category: lunch-and-dinners
 description: "My mom isn't a fan of Brussels sprouts, but she loved this recipe! The combination of balsamic vinegar and maple syrup gives the sprouts a delicious flavor."
 image: "/images/uploads/balsamic-brussels-sprouts.jpg"
+image_position: "50% 47%"
 image_alt: "Balsamic Brussels Sprouts"
 prep_time: 10
 cook_time: 25

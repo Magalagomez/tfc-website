@@ -4,6 +4,7 @@ date: 2025-04-30T09:08:00
 category: breakfast
 description: "Get creative with protein powder! Besides smoothies, you can make lots of delicious recipes like this Golden Chia Pudding with Baitz Complete Golden protein."
 image: "/images/uploads/golden-chia-pudding.jpg"
+image_position: "40% 50%"
 image_alt: "Golden Chia Pudding"
 prep_time: 5
 cook_time: 

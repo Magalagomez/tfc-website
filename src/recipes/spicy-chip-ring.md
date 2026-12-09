@@ -4,6 +4,7 @@ date: 2023-05-16T10:26:00
 category: appetizers
 description: "The star snack of every get-together! You'll surprise your guests with this super easy recipe. La Sabrozita salsa is a must!"
 image: "/images/uploads/spicy-chip-ring.jpg"
+image_position: "50% 63%"
 image_alt: "Spicy Chip Ring (Rosca de Papas)"
 prep_time: 15
 cook_time: 5

@@ -4,6 +4,7 @@ date: 2023-04-14T12:18:00
 category: lunch-and-dinners
 description: "We have these skewers at home once a week! We like them with a chile piquín and lime salsa and a side like corn."
 image: "/images/uploads/sirloin-skewers.jpg"
+image_position: "70% 50%"
 image_alt: "Sirloin Skewers"
 prep_time: 20
 cook_time: 30

@@ -4,6 +4,7 @@ date: 2023-03-25T13:10:00
 category: breakfast
 description: "Another great breakfast-to-go idea!"
 image: "/images/uploads/strawberry-shortcake-overnight-oats.jpg"
+image_position: "50% 42%"
 image_alt: "Strawberry Shortcake Overnight Oats"
 prep_time: 5
 cook_time: 

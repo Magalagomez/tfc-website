@@ -4,6 +4,7 @@ date: 2023-02-07T10:28:00
 category: breakfast
 description: "When I want a light but delicious breakfast, I make this smoothie!"
 image: "/images/uploads/blueberry-smoothie.jpg"
+image_position: "50% 17%"
 image_alt: "Blueberry Smoothie"
 prep_time: 5
 cook_time: 

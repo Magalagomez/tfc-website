@@ -4,6 +4,7 @@ date: 2023-10-11T08:05:00
 category: lunch-and-dinners
 description: "Lately we make a different recipe every Tuesday night at home, and I've loved getting out of the routine to try new things. This dish is here to stay."
 image: "/images/uploads/beef-and-broccoli.jpg"
+image_position: "50% 35%"
 image_alt: "Beef and Broccoli"
 prep_time: 15
 cook_time: 15

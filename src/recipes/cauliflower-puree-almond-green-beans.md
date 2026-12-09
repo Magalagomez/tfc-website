@@ -4,6 +4,7 @@ date: 2023-04-23T10:48:00
 category: lunch-and-dinners
 description: "My boyfriend and I love cooking together. We're always looking for new recipes and adapting them to our taste! We loved these as sides for any protein."
 image: "/images/uploads/cauliflower-puree-almond-green-beans.jpg"
+image_position: "50% 58%"
 image_alt: "Cauliflower Purée and Almond Green Beans"
 prep_time: 15
 cook_time: 25

@@ -4,6 +4,7 @@ date: 2024-06-02T10:52:00
 category: breakfast
 description: "Mango has always been my favorite fruit, and now that it's in season I have this breakfast on repeat. It's a great meal prep option to take to work."
 image: "/images/uploads/coconut-mango-chia-pudding.jpg"
+image_position: "50% 39%"
 image_alt: "Coconut Mango Chia Pudding"
 prep_time: 10
 cook_time: 

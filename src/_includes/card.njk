@@ -9,7 +9,7 @@
   data-date="{{ r.date.toISOString() }}">
   <a class="card-link" href="{{ href }}">
     <div class="card-img">
-      {% if r.data.image %}<img src="{{ img }}" alt="{{ r.data.image_alt or r.data.title }}" loading="lazy">{% else %}<span class="ph">✦</span>{% endif %}
+      {% if r.data.image %}<img src="{{ img }}"{% if r.data.image_position %} style="object-position: {{ r.data.image_position }}"{% endif %} alt="{{ r.data.image_alt or r.data.title }}" loading="lazy">{% else %}<span class="ph">✦</span>{% endif %}
     </div>
     <span class="pill">{{ r.data.category | catName(categories) }}</span>
     <h3 class="card-title">{{ r.data.title }}</h3>

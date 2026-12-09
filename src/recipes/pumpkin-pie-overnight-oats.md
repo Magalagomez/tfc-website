@@ -4,6 +4,7 @@ date: 2023-10-25T10:09:00
 category: breakfast
 description: "This month I want pumpkin spice in everything, so I made these fall oats you're going to love."
 image: "/images/uploads/pumpkin-pie-overnight-oats.jpg"
+image_position: "50% 58%"
 image_alt: "Pumpkin Pie Overnight Oats"
 prep_time: 5
 cook_time: 

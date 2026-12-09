@@ -4,6 +4,7 @@ date: 2025-02-16T16:51:00
 category: desserts
 description: "From a simple alfajor cookie to a spectacular cake. That's why I love being creative in the kitchen!"
 image: "/images/uploads/alfajor-cake.jpg"
+image_position: "50% 27%"
 image_alt: "Alfajor Cake"
 prep_time: 45
 cook_time: 20

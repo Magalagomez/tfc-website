@@ -4,6 +4,7 @@ date: 2023-01-28T12:41:00
 category: lunch-and-dinners
 description: "When I really don't have time to make lunch or dinner but want something delicious, this is my go-to. It's nothing fancy, but here's the recipe."
 image: "/images/uploads/smoked-salmon-toast.jpg"
+image_position: "50% 58%"
 image_alt: "Smoked Salmon Toast"
 prep_time: 5
 cook_time: 

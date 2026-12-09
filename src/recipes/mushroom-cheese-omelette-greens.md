@@ -4,6 +4,7 @@ date: 2023-09-19T09:32:00
 category: breakfast
 description: "I really recommend the new Baitz product! With Complete Greens you can make your morning green juice in seconds. Everything you need is in a powder: just mix it with water and you're done. Lately I love having a green juice with breakfast to feel great all day, and this will be my lifesaver when I'm in a hurry."
 image: "/images/uploads/mushroom-cheese-omelette-greens.jpg"
+image_position: "40% 70%"
 image_alt: "Mushroom and Cheese Omelette with Complete Greens"
 prep_time: 5
 cook_time: 10

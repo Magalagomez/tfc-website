@@ -4,6 +4,7 @@ date: 2023-03-08T10:00:00
 category: lunch-and-dinners
 description: "Another classic from home that we all love."
 image: "/images/uploads/cream-of-broccoli-soup.jpg"
+image_position: "60% 65%"
 image_alt: "Cream of Broccoli Soup"
 prep_time: 5
 cook_time: 15

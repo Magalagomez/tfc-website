@@ -4,6 +4,7 @@ date: 2023-11-12T12:15:00
 category: healthy-desserts
 description: "Thanksgiving is almost here, and we love celebrating with pecan pie! If you're looking for a healthy option, you have to make these pecan pie bars. They're paleo, vegan and gluten-free, and taste just like regular pecan pie."
 image: "/images/uploads/healthier-pecan-pie-bars.jpg"
+image_position: "50% 43%"
 image_alt: "Healthy(er) Pecan Pie Bars"
 prep_time: 15
 cook_time: 39

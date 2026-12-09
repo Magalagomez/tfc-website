@@ -4,6 +4,7 @@ date: 2023-12-14T13:41:00
 category: lunch-and-dinners
 description: "With so many holiday parties, I'm craving something light, green and healthy. The green goddess salad recently went viral on social media, and this is my version."
 image: "/images/uploads/green-goddess-salad.jpg"
+image_position: "60% 50%"
 image_alt: "Green Goddess Salad"
 prep_time: 15
 cook_time: 

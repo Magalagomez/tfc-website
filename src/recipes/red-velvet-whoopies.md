@@ -4,6 +4,7 @@ date: 2024-02-14T07:20:00
 category: desserts
 description: "Happy Valentine's Day! I made these whoopies for my friends at my Valentine's get-together and they loved them! Here's the recipe so you can treat your friends or partner too."
 image: "/images/uploads/red-velvet-whoopies.jpg"
+image_position: "40% 50%"
 image_alt: "Red Velvet Whoopies"
 prep_time: 30
 cook_time: 10

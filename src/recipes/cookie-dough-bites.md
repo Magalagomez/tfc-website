@@ -4,6 +4,7 @@ date: 2023-01-29T11:46:00
 category: healthy-desserts
 description: "The perfect snack for that afternoon craving for something sweet but healthy."
 image: "/images/uploads/cookie-dough-bites.jpg"
+image_position: "40% 58%"
 image_alt: "Cookie Dough Bites"
 prep_time: 10
 cook_time: 

@@ -4,6 +4,7 @@ date: 2023-06-20T09:19:00
 category: breakfast
 description: "This dish is a very popular breakfast in North Africa and the Middle East. It's basically eggs poached in a tomato and pepper sauce."
 image: "/images/uploads/shakshuka.jpg"
+image_position: "50% 43%"
 image_alt: "Shakshuka"
 prep_time: 10
 cook_time: 15

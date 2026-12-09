@@ -4,6 +4,7 @@ date: 2023-02-09T10:01:00
 category: desserts
 description: "Valentine's Day is almost here, and what better way to celebrate than gifting your partner or friends some super quick peanut butter cups with only 3 ingredients! I used Half and Half's delicious peanut butter."
 image: "/images/uploads/peanut-butter-hearts.jpg"
+image_position: "50% 76%"
 image_alt: "Peanut Butter Hearts"
 prep_time: 15
 cook_time: 

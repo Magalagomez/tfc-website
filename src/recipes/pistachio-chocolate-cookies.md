@@ -4,6 +4,7 @@ date: 2025-01-25T16:17:00
 category: desserts
 description: "Pistachio has been my obsession lately, and I've experimented with lots of recipes, from milk and breakfasts to these incredible cookies!"
 image: "/images/uploads/pistachio-chocolate-cookies.jpg"
+image_position: "50% 46%"
 image_alt: "Pistachio-Stuffed Chocolate Chunk Cookies"
 prep_time: 90
 cook_time: 12

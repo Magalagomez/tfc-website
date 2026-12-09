@@ -4,6 +4,7 @@ date: 2026-12-08
 category: breakfast
 description: "My favorite overnight oats recipe! I love having breakfast ready in the fridge, especially on busy mornings when I’m on the go."
 image: "/images/uploads/banana-bread-overnight-oats.jpg"
+image_position: "40% 58%"
 image_alt: "Banana bread overnight oats topped with sliced banana, chopped pecans, a nut butter drizzle and cinnamon"
 prep_time:
 cook_time:

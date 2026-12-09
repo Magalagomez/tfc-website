@@ -4,6 +4,7 @@ date: 2025-02-05T18:22:00
 category: healthy-desserts
 description: "If you like Reese's, you're going to love this homemade version made with better-for-you ingredients."
 image: "/images/uploads/date-almond-butter-cups.jpg"
+image_position: "50% 42%"
 image_alt: "Date Almond Butter Cups"
 prep_time: 20
 cook_time: 

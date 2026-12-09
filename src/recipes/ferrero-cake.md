@@ -4,6 +4,7 @@ date: 2024-05-04T19:55:00
 category: desserts
 description: "I don't sell cakes, but when someone special asks me for one, I'm happy to make it. That was the case with this cake, and I love that the result of hours in the kitchen gets to be part of a special occasion."
 image: "/images/uploads/ferrero-cake.jpg"
+image_position: "50% 43%"
 image_alt: "Ferrero Cake"
 prep_time: 
 cook_time: 

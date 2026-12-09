@@ -4,6 +4,7 @@ date: 2023-05-10T09:06:00
 category: healthy-desserts
 description: "Don't have a gift for your mom, grandma or mother-in-law this Mother's Day? Here's a super easy and quick recipe you can make in under 30 minutes! These vegan, gluten-free macaroons made with Half and Half shredded coconut are the perfect dessert to enjoy this Mother's Day."
 image: "/images/uploads/healthier-chocolate-macaroons.jpg"
+image_position: "50% 47%"
 image_alt: "Healthy(er) Chocolate Macaroons"
 prep_time: 10
 cook_time: 22

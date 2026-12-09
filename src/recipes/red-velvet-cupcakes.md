@@ -4,6 +4,7 @@ date: 2026-12-08T19:33:00
 category: desserts
 description: "These cupcakes taste exactly like the ones I used to buy all the time when I went away to study. Super moist, with a soft, delicious frosting."
 image: "/images/uploads/red-velvet-cupcakes.jpg"
+image_position: "50% 69%"
 image_alt: "Red velvet cupcakes with cream cheese frosting and chocolate pearls, one with a bite taken out"
 prep_time: 30
 cook_time: 20

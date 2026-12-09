@@ -4,6 +4,7 @@ date: 2023-03-10T09:05:00
 category: healthy-desserts
 description: "I entered this recipe in a healthy cooking contest and made it to the final, so I promise you it's really good!"
 image: "/images/uploads/tahini-blondies.jpg"
+image_position: "60% 69%"
 image_alt: "Tahini Blondies"
 prep_time: 10
 cook_time: 22

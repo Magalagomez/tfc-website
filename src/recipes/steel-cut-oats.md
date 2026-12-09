@@ -4,6 +4,7 @@ date: 2023-05-28T11:02:00
 category: breakfast
 description: "Steel cut oats are oat groats cut into 3 pieces. They're less processed than rolled oats but have the same benefits. This is my basic recipe, and they turn out perfect every time."
 image: "/images/uploads/steel-cut-oats.jpg"
+image_position: "50% 42%"
 image_alt: "Steel Cut Oats"
 prep_time: 2
 cook_time: 35

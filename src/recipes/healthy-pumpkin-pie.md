@@ -4,6 +4,7 @@ date: 2023-10-16T08:17:00
 category: healthy-desserts
 description: "I couldn't skip sharing a pumpkin pie recipe this season, and I loved this one because it has no gluten or refined sugar."
 image: "/images/uploads/healthy-pumpkin-pie.jpg"
+image_position: "50% 37%"
 image_alt: "Healthy Pumpkin Pie"
 prep_time: 20
 cook_time: 60

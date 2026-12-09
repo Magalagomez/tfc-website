@@ -4,6 +4,7 @@ date: 2023-01-20T10:36:00
 category: desserts
 description: "I can't imagine a more perfect combination: toffee, brown butter and chocolate in a soft cookie. The first time I made these cookies I was blown away by the flavor. If you're a cookie fan like me, you have to try them."
 image: "/images/uploads/brown-butter-toffee-chocolate-cookies.jpg"
+image_position: "50% 58%"
 image_alt: "My Favorite Cookies: Brown Butter Toffee Chocolate Chunk"
 prep_time: 
 cook_time: 12

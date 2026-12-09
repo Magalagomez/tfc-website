@@ -4,6 +4,7 @@ date: 2023-06-04T18:07:00
 category: desserts
 description: "If you're a fan of the super famous Levain Bakery cookies in New York, you have to make these. They turn out identical: chunky and delicious."
 image: "/images/uploads/levain-bakery-style-cookies.jpg"
+image_position: "50% 43%"
 image_alt: "Levain Bakery-Style Cookies"
 prep_time: 15
 cook_time: 10

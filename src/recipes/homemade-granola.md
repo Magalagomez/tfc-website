@@ -4,6 +4,7 @@ date: 2023-02-17T09:30:00
 category: breakfast
 description: "For several years I've made granola at home, because most store-bought granolas have way too much sugar. I also prefer it because I can add the mix-ins I like!"
 image: "/images/uploads/homemade-granola.jpg"
+image_position: "50% 37%"
 image_alt: "Homemade Granola"
 prep_time: 5
 cook_time: 15

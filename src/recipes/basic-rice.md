@@ -4,6 +4,7 @@ date: 2023-02-23T09:58:00
 category: lunch-and-dinners
 description: "Such a simple recipe, but a lot of people don't know how to make it. The secret is the 2:1 ratio. We like to serve it with chicken, beef, or anything!"
 image: "/images/uploads/basic-rice.jpg"
+image_position: "50% 42%"
 image_alt: "Basic Rice"
 prep_time: 2
 cook_time: 20

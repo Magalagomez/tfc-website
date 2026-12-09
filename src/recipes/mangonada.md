@@ -4,6 +4,7 @@ date: 2023-03-22T11:59:00
 category: desserts
 description: "When it's mango season I love making this refreshing smoothie! The new spicy Baitz give it a special touch."
 image: "/images/uploads/mangonada.jpg"
+image_position: "50% 43%"
 image_alt: "Mangonada"
 prep_time: 10
 cook_time: 

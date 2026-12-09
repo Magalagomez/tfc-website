@@ -4,6 +4,7 @@ date: 2023-03-24T09:17:00
 category: desserts
 description: "Since I was little, whenever someone asked me my favorite dessert I'd say \"pecan pie,\" but strangely I had never made one. This Thanksgiving I decided to make one and it became my favorite."
 image: "/images/uploads/the-best-pecan-pie.jpg"
+image_position: "50% 57%"
 image_alt: "The Best Pecan Pie"
 prep_time: 
 cook_time: 75

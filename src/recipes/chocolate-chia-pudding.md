@@ -4,6 +4,7 @@ date: 2023-02-22
 category: breakfast
 description: "I have to be at class every day at 7am, so I need creative breakfast ideas to take with me. This has been one of my favorites."
 image: "/images/uploads/chocolate-chia-pudding.jpg"
+image_position: "50% 42%"
 image_alt: "Chocolate chia pudding in a glass topped with granola, cacao nibs and shredded coconut"
 prep_time: 5
 cook_time:

@@ -4,6 +4,7 @@ date: 2023-06-14T11:24:00
 category: lunch-and-dinners
 description: "I'm almost sure there's no better sandwich combination. If you haven't tried it, you have to! It's actor Stanley Tucci's favorite."
 image: "/images/uploads/prosciutto-mozzarella-pesto-sandwich.jpg"
+image_position: "50% 53%"
 image_alt: "Prosciutto Mozzarella Pesto Sandwich"
 prep_time: 5
 cook_time: 8

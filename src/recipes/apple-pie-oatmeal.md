@@ -4,6 +4,7 @@ date: 2023-04-07T11:53:00
 category: breakfast
 description: "Since I start class at 7am every day, the days I have time to make breakfast are priceless. This oatmeal is perfect when you want something warm and comforting."
 image: "/images/uploads/apple-pie-oatmeal.jpg"
+image_position: "50% 42%"
 image_alt: "Apple Pie Oatmeal"
 prep_time: 5
 cook_time: 25

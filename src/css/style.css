@@ -192,3 +192,7 @@ a { color: inherit; }
   .recipe-hero { aspect-ratio: auto; max-height: 240px; }
 }
 .checklist .ing-group { font-family: var(--display); font-weight: 700; font-size: 16px; padding-top: 14px; }
+/* Photo frames: keep the photo inside the frame's shape so cropping and photo focus work */
+.card-img, .recipe-hero, .today-img, .circle { position: relative; }
+.card-img img, .recipe-hero img, .today-img img, .circle img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media print { .recipe-hero img { position: static; max-height: 240px; } }

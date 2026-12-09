@@ -4,6 +4,7 @@ date: 2023-03-06T09:00:00
 category: healthy-desserts
 description: "Since I love everything sweet, I like having healthy snacks on hand for the afternoon or for dessert!"
 image: "/images/uploads/healthier-chocolate-chip-pecan-cookies.jpg"
+image_position: "50% 57%"
 image_alt: "Healthy(er) Chocolate Chip Pecan Cookies"
 prep_time: 10
 cook_time: 12

@@ -4,6 +4,7 @@ date: 2023-02-13T12:12:00
 category: desserts
 description: "If you still don't know what to make for dessert this Valentine's Day, you have to make this mostachón. It's my grandma's recipe, and she's made it for family meals since we were little. We all love it!"
 image: "/images/uploads/strawberry-meringue-cake.jpg"
+image_position: "50% 27%"
 image_alt: "Strawberry Mostachón"
 prep_time: 
 cook_time: 50

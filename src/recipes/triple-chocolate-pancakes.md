@@ -4,6 +4,7 @@ date: 2023-02-19T11:45:00
 category: breakfast
 description: "Sundays call for pancakes! This is one of those breakfasts that you never want to end once you start eating it. The star ingredient is Vero Amore's Rawtella!"
 image: "/images/uploads/triple-chocolate-pancakes.jpg"
+image_position: "50% 34%"
 image_alt: "Triple Chocolate Pancakes"
 prep_time: 5
 cook_time: 10

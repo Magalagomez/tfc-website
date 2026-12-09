@@ -4,6 +4,7 @@ date: 2024-07-20T11:00:00
 category: breakfast
 description: "I love having protein smoothies for breakfast to start the day with energy and stay fresh during summer. I had never thought of making a piña colada smoothie, and I loved it!"
 image: "/images/uploads/pina-colada-smoothie.jpg"
+image_position: "50% 43%"
 image_alt: "Piña Colada Smoothie"
 prep_time: 5
 cook_time: 

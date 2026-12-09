@@ -4,6 +4,7 @@ date: 2023-09-06T08:17:00
 category: healthy-desserts
 description: "I've seen Snickers date bark everywhere, but I'm of the mindset that I'd rather put in a little more time and have it look like a real Snickers."
 image: "/images/uploads/healthier-snickers-bars.jpg"
+image_position: "50% 43%"
 image_alt: "Healthy(er) Snickers Bars"
 prep_time: 40
 cook_time: 

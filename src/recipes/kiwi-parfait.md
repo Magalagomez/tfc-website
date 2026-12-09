@@ -4,6 +4,7 @@ date: 2023-04-16T10:48:00
 category: breakfast
 description: "I usually make parfaits with berries, but I loved it with kiwi. Berry Nuts granola is a must for a delicious crunchy touch."
 image: "/images/uploads/kiwi-parfait.jpg"
+image_position: "50% 37%"
 image_alt: "Kiwi Parfait"
 prep_time: 10
 cook_time: 

@@ -4,6 +4,7 @@ date: 2023-03-28T10:07:00
 category: lunch-and-dinners
 description: "These two go hand in hand, no matter what. The secret to crispy, golden bread is mayonnaise! And you have no idea how good Nature's Own Thick Sliced Multigrain bread is."
 image: "/images/uploads/tomato-soup-grilled-cheese.jpg"
+image_position: "50% 47%"
 image_alt: "Tomato Soup with Grilled Cheese"
 prep_time: 10
 cook_time: 50

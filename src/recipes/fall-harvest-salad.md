@@ -4,6 +4,7 @@ date: 2023-11-05T11:01:00
 category: lunch-and-dinners
 description: "This kale, sweet potato, chickpea, apple, pumpkin seed and pistachio salad with an unreal maple dressing is the only salad you'll want to make this fall."
 image: "/images/uploads/fall-harvest-salad.jpg"
+image_position: "50% 63%"
 image_alt: "Fall Harvest Salad"
 prep_time: 15
 cook_time: 30

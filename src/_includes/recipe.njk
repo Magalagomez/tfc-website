@@ -24,7 +24,7 @@ layout: base.njk
   </header>
 
   <div class="wrap">
-    <div class="recipe-hero">{% if image %}<img src="{{ image | rel }}" alt="{{ image_alt or title }}" itemprop="image">{% else %}<span class="ph">✦</span>{% endif %}</div>
+    <div class="recipe-hero">{% if image %}<img src="{{ image | rel }}"{% if image_position %} style="object-position: {{ image_position }}"{% endif %} alt="{{ image_alt or title }}" itemprop="image">{% else %}<span class="ph">✦</span>{% endif %}</div>
   </div>
 
   <div class="wrap recipe-body">

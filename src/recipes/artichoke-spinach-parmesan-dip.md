@@ -4,6 +4,7 @@ date: 2026-12-08T19:20:00
 category: appetizers
 description: "I love Costco's artichoke dip, but this time I wanted to learn how to make it myself! I made it last weekend as a snack for a little dinner I hosted at my place, and we all loved it!"
 image: "/images/uploads/artichoke-spinach-parmesan-dip.jpg"
+image_position: "50% 37%"
 image_alt: "Creamy artichoke spinach parmesan dip in a glass bowl with pita chips"
 prep_time:
 cook_time:

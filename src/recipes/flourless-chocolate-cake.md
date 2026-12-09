@@ -4,6 +4,7 @@ date: 2023-04-19T09:35:00
 category: desserts
 description: "If you're gluten intolerant or just don't want a dessert with flour, you're going to love this!"
 image: "/images/uploads/flourless-chocolate-cake.jpg"
+image_position: "60% 42%"
 image_alt: "Flourless Chocolate Cake"
 prep_time: 20
 cook_time: 25

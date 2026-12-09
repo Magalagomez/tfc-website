@@ -4,6 +4,7 @@ date: 2023-01-30T10:47:00
 category: breakfast
 description: "I love Nucolato because besides being delicious, it's a much healthier option than any other hazelnut spread. I love having my healthy crepes for breakfast, and there's nothing better than filling them with the new Nucolato Crunchy. You have to try it!"
 image: "/images/uploads/healthy-crepes-with-nucolato.jpg"
+image_position: "50% 57%"
 image_alt: "Healthy Crepes with Nucolato"
 prep_time: 
 cook_time: 

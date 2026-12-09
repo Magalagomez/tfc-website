@@ -4,6 +4,7 @@ date: 2024-09-30T09:11:00
 category: breakfast
 description: "This cereal was my favorite my whole childhood, and I loved recreating it with better ingredients. A great tip when you have cereal for breakfast: add protein powder to your milk for a more complete, balanced breakfast."
 image: "/images/uploads/healthier-cinnamon-toast-crunch.jpg"
+image_position: "50% 53%"
 image_alt: "Healthy(er) Cinnamon Toast Crunch with Protein Milk"
 prep_time: 15
 cook_time: 18
