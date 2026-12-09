@@ -2,6 +2,7 @@
 title: "Chamoy Popsicles"
 date: 2023-04-11T10:21:00
 category: desserts
+types: ["Frozen Treats"]
 description: "When I was little, I loved experimenting with popsicles in different flavors for summer days. These chamoy popsicles are super refreshing. Serve them with Baitz strawberry!"
 image: "/images/uploads/chamoy-popsicles-photo.jpg"
 image_position: "50% 43%"

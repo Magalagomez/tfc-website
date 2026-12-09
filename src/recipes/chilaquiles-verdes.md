@@ -2,6 +2,7 @@
 title: "Chilaquiles Verdes"
 date: 2023-03-21T09:13:00
 category: breakfast
+types: ["Eggs"]
 description: "I usually have a sweet breakfast, but when I go savory, what I crave most is some good chilaquiles! La Sabrozita green salsa is the best solution when you don't have time to make salsa from scratch!"
 image: "/images/uploads/chilaquiles-verdes.jpg"
 image_alt: "Chilaquiles Verdes"

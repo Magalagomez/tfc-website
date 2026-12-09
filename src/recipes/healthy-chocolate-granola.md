@@ -2,6 +2,7 @@
 title: "Healthy Chocolate Granola"
 date: 2023-12-13T15:08:00
 category: breakfast
+types: ["Granola"]
 description: "Homemade granola is essential at my house, and it should be at yours too, since you can choose your own toppings and reduce or skip the sugar. I recommend adding ingredients from Half and Half to your granola, like the mulberries and coconut flakes I used."
 image: "/images/uploads/healthy-chocolate-granola-photo.jpg"
 image_position: "50% 43%"

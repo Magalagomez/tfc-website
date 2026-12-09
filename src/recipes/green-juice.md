@@ -2,6 +2,7 @@
 title: "Green Juice"
 date: 2023-03-18T09:57:00
 category: breakfast
+types: ["Drinks"]
 description: "I had never tried a green juice as good as this one. I tried it in Punta Mita and loved the sweetness the orange juice and pineapple give it!"
 image: "/images/uploads/green-juice.jpg"
 image_alt: "Green Juice"

@@ -2,6 +2,7 @@
 title: "Pumpkin Spice Granola"
 date: 2024-10-22T14:50:00
 category: breakfast
+types: ["Granola"]
 description: "I've shared several homemade granola recipes because it's simply a thousand times better than store-bought. Now that it's fall, you have to make this pumpkin spice one to add to your smoothies, yogurt, pancakes and more."
 image: "/images/uploads/pumpkin-spice-granola.jpg"
 image_position: "50% 43%"

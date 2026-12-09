@@ -2,6 +2,7 @@
 title: "Italian Meringue"
 date: 2023-03-27T22:56:00
 category: desserts
+types: ["Candy & Sweets"]
 description: "It's the firmest meringue of all, ideal for decorating cakes, pies and tarts! My favorite way to use it is on vanilla cake with pistachio crunch!"
 image: "/images/uploads/italian-meringue.jpg"
 image_position: "50% 42%"

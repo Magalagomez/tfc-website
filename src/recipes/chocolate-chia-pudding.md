@@ -2,6 +2,7 @@
 title: "Chocolate Chia Pudding"
 date: 2023-02-22
 category: breakfast
+types: ["Chia Pudding"]
 description: "I have to be at class every day at 7am, so I need creative breakfast ideas to take with me. This has been one of my favorites."
 image: "/images/uploads/chocolate-chia-pudding.jpg"
 image_position: "50% 42%"

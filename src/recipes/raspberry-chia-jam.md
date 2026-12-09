@@ -2,6 +2,7 @@
 title: "Raspberry Chia Jam"
 date: 2023-01-26T09:47:00
 category: breakfast
+types: ["Toasts"]
 description: "Most (if not all) of the jams you find at the grocery store have way too much sugar. That's why I like making this homemade jam that's ready in under 5 minutes and is much healthier."
 image: "/images/uploads/raspberry-chia-jam.jpg"
 image_alt: "Raspberry Chia Jam"

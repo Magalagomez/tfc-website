@@ -2,6 +2,7 @@
 title: "Brioche Hazelnut Muffins"
 date: 2023-10-01T09:13:00
 category: desserts
+types: ["Breads & Pastries"]
 description: "If you're a Nucolato fan like me, you have to make these muffins."
 image: "/images/uploads/brioche-hazelnut-muffins-photo.jpg"
 image_position: "50% 43%"

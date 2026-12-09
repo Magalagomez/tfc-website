@@ -2,6 +2,7 @@
 title: "Pan de Muerto"
 date: 2023-10-22T14:10:00
 category: desserts
+types: ["Breads & Pastries"]
 description: "If you haven't enjoyed a traditional pan de muerto this month, there's still time to make this recipe. You're going to love it."
 image: "/images/uploads/pan-de-muerto-photo.jpg"
 image_position: "50% 43%"

@@ -2,6 +2,7 @@
 title: "Oreo Donuts"
 date: 2023-01-23T11:11:00
 category: desserts
+types: ["Breads & Pastries"]
 description: "People ask me a lot what kind of recipes I'm going to share on this account. I see life as a balance: trying to eat healthy most of the time, but also enjoying a good dessert every once in a while… like these Oreo donuts."
 image: "/images/uploads/oreo-donuts.jpg"
 image_alt: "Oreo Donuts"

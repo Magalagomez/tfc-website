@@ -24,13 +24,21 @@
       "Oatmeal",
       "Pancakes & Waffles",
       "Smoothie Bowls",
-      "Toasts"
+      "Toasts",
+      "Chia Pudding",
+      "Granola",
+      "Eggs",
+      "Drinks"
     ],
     "desserts": [
       "Cookies",
       "Cupcakes",
       "Brownies",
-      "Cakes"
+      "Cakes",
+      "Pies",
+      "Breads & Pastries",
+      "Frozen Treats",
+      "Candy & Sweets"
     ],
     "healthy-desserts": [
       "Cookies",
@@ -46,15 +54,22 @@
       "Pancakes & Waffles",
       "Smoothie Bowls",
       "Toasts",
+      "Chia Pudding",
+      "Granola",
+      "Eggs",
+      "Drinks",
       "Cookies",
       "Cupcakes",
       "Brownies",
       "Cakes",
+      "Pies",
+      "Breads & Pastries",
+      "Frozen Treats",
+      "Candy & Sweets",
       "Brownies & Bars",
       "Cakes & Breads",
       "Pies & Tarts",
-      "Bites & Truffles",
-      "Frozen Treats"
+      "Bites & Truffles"
     ]
   }
 }

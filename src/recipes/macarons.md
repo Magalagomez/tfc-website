@@ -2,6 +2,7 @@
 title: "Macarons"
 date: 2023-04-04T11:11:00
 category: desserts
+types: ["Cookies"]
 description: "A unique dessert, and there's a misconception that they're very hard to make. This recipe is very easy and they always turn out perfect!"
 image: "/images/uploads/macarons.jpg"
 image_alt: "Macarons"

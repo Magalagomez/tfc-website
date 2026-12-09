@@ -33,7 +33,7 @@ content:
             - { value: healthy-desserts, label: Healthy Desserts }
             - { value: desserts, label: Desserts }
       - name: types
-        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts. Desserts: Cookies, Cupcakes, Brownies, Cakes. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
+        label: "Type (Breakfast: Smoothies, Oatmeal, Pancakes & Waffles, Smoothie Bowls, Toasts, Chia Pudding, Granola, Eggs, Drinks. Desserts: Cookies, Cupcakes, Brownies, Cakes, Pies, Breads & Pastries, Frozen Treats, Candy & Sweets. Healthy Desserts: Cookies, Brownies & Bars, Cakes & Breads, Pies & Tarts, Bites & Truffles, Frozen Treats)"
         type: select
         options:
           multiple: true
@@ -43,15 +43,22 @@ content:
             - { value: "Pancakes & Waffles", label: "Pancakes & Waffles" }
             - { value: "Smoothie Bowls", label: "Smoothie Bowls" }
             - { value: "Toasts", label: "Toasts" }
+            - { value: "Chia Pudding", label: "Chia Pudding" }
+            - { value: "Granola", label: "Granola" }
+            - { value: "Eggs", label: "Eggs" }
+            - { value: "Drinks", label: "Drinks" }
             - { value: "Cookies", label: "Cookies" }
             - { value: "Cupcakes", label: "Cupcakes" }
             - { value: "Brownies", label: "Brownies" }
             - { value: "Cakes", label: "Cakes" }
+            - { value: "Pies", label: "Pies" }
+            - { value: "Breads & Pastries", label: "Breads & Pastries" }
+            - { value: "Frozen Treats", label: "Frozen Treats" }
+            - { value: "Candy & Sweets", label: "Candy & Sweets" }
             - { value: "Brownies & Bars", label: "Brownies & Bars" }
             - { value: "Cakes & Breads", label: "Cakes & Breads" }
             - { value: "Pies & Tarts", label: "Pies & Tarts" }
             - { value: "Bites & Truffles", label: "Bites & Truffles" }
-            - { value: "Frozen Treats", label: "Frozen Treats" }
       - { name: description, label: Short description (1 or 2 sentences), type: text }
       - { name: image, label: Main photo, type: image }
       - { name: image_alt, label: Photo description (for accessibility), type: string }
