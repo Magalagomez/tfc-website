@@ -3,7 +3,8 @@ title: "Shrimp Spring Rolls with Peanut Sauce"
 date: 2023-03-30T14:02:00
 category: appetizers
 description: "When I go to a Vietnamese restaurant I always order these, but recently I decided to make them at home and they're super easy. You have to make them!"
-image: "/images/uploads/shrimp-spring-rolls.jpg"
+image: "/images/uploads/shrimp-spring-rolls-photo.jpg"
+image_position: "50% 57%"
 image_alt: "Shrimp Spring Rolls with Peanut Sauce"
 prep_time: 30
 cook_time: 

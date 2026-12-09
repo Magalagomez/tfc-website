@@ -3,7 +3,8 @@ title: "Jennifer Aniston Salad"
 date: 2023-03-04T10:10:00
 category: lunch-and-dinners
 description: "They say Jennifer Aniston ate this salad every day while filming Friends. I loved it because it's very fresh and light, a great dinner idea."
-image: "/images/uploads/jennifer-aniston-salad.jpg"
+image: "/images/uploads/jennifer-aniston-salad-photo.jpg"
+image_position: "50% 61%"
 image_alt: "Jennifer Aniston Salad"
 prep_time: 10
 cook_time: 15

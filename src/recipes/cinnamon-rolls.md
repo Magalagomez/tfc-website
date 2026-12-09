@@ -3,7 +3,7 @@ title: "Cinnamon Rolls"
 date: 2023-02-11T12:06:00
 category: desserts
 description: "Some expert bakers taught me how to make these cinnamon rolls, and I'll never want to make a different recipe. They're out of this world."
-image: "/images/uploads/cinnamon-rolls.jpg"
+image: "/images/uploads/cinnamon-rolls-photo.jpg"
 image_alt: "Cinnamon Rolls"
 prep_time: 
 cook_time: 20

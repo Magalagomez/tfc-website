@@ -3,7 +3,8 @@ title: "Hazelnut Swirl Banana Bread with Nucolato"
 date: 2023-03-02T09:00:00
 category: healthy-desserts
 description: "I've always loved banana bread, but with hazelnut spread even more! It's the perfect combination!"
-image: "/images/uploads/nucolato-banana-bread.jpg"
+image: "/images/uploads/nucolato-banana-bread-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Hazelnut Swirl Banana Bread with Nucolato"
 prep_time: 15
 cook_time: 60

@@ -3,8 +3,8 @@ title: "Kale Salmon Bowl"
 date: 2023-02-10T12:23:00
 category: lunch-and-dinners
 description: "I can easily say this is my favorite salad. I tried it at a restaurant and loved it, so now it's part of the menu at home."
-image: "/images/uploads/kale-salmon-bowl.jpg"
-image_position: "50% 43%"
+image: "/images/uploads/kale-salmon-bowl-photo.jpg"
+image_position: "50% 53%"
 image_alt: "Kale Salmon Bowl"
 prep_time: 
 cook_time: 25
