@@ -2,5 +2,15 @@
   "name": "Time flies Cooking",
   "tagline": "Simple & delicious recipes",
   "description": "Easy, cozy, everyday cooking, from 10-minute breakfasts to guilt-free healthy desserts.",
-  "instagram": "https://www.instagram.com/timefliescooking?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw=="
+  "instagram": "https://www.instagram.com/timefliescooking?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==",
+  "popular": [
+    "Brown Butter Chocolate Chunk Cookies",
+    "The Best Pecan Pie",
+    "Banana Bread Overnight Oats",
+    "Healthy Pancakes",
+    "Beef and Broccoli",
+    "Kale Salmon Bowl",
+    "Jennifer Aniston Salad",
+    "Maca Bomb Smoothie"
+  ]
 }

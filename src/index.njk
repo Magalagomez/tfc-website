@@ -56,10 +56,11 @@ permalink: /
 
 <section class="wrap section">
   <div class="section-head">
-    <div><h2 class="h2">Fresh from the kitchen</h2><p class="muted">The newest recipes, posted daily.</p></div>
+    <div><h2 class="h2">Popular recipes</h2><p class="muted">Our readers' favorites.</p></div>
     <a class="see-all" href="{{ '/recipes/' | rel }}">View all</a>
   </div>
   <div class="grid grid-4">
-    {% for r in collections.recipes | limit(8) %}{{ card(r, categories, r.url | rel, r.data.image | rel) }}{% endfor %}
+    {% set popular = collections.recipes | byTitles(site.popular) %}{% if not popular.length %}{% set popular = collections.recipes | limit(8) %}{% endif %}
+    {% for r in popular %}{{ card(r, categories, r.url | rel, r.data.image | rel) }}{% endfor %}
   </div>
 </section>

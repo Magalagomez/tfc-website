@@ -112,6 +112,7 @@ content:
       - { name: instagram, label: Instagram link, type: string }
       - { name: tiktok, label: TikTok link, type: string }
       - { name: email, label: Contact email, type: string }
+      - { name: popular, label: "Popular recipes on the home page (type each recipe title exactly, in order)", type: string, list: true }
 
   - name: about
     label: About page

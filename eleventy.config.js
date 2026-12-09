@@ -34,6 +34,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("byCategory", (items, slug) =>
     (items || []).filter((r) => r.data.category === slug)
   );
+  eleventyConfig.addFilter("byTitles", (items, titles) => {
+    const norm = (s) => String(s || "").trim().toLowerCase();
+    return (titles || []).map((t) => (items || []).find((r) => norm(r.data.title) === norm(t))).filter(Boolean);
+  });
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("totalTime", (d) => (Number(d.prep_time) || 0) + (Number(d.cook_time) || 0));
   eleventyConfig.addFilter("minutes", (m) => {
