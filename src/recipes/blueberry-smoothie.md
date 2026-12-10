@@ -4,8 +4,8 @@ date: 2023-02-07T10:28:00
 category: breakfast
 types: ["Smoothies"]
 description: "When I want a light but delicious breakfast, I make this smoothie!"
-image: "/images/uploads/blueberry-smoothie.jpg"
-image_position: "50% 17%"
+image: "/images/uploads/blueberry-smoothie-photo.jpg"
+image_position: "50% 37%"
 image_alt: "Blueberry Smoothie"
 prep_time: 5
 cook_time: 

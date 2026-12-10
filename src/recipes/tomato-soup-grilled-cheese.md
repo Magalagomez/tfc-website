@@ -5,8 +5,8 @@ category: lunch-and-dinners
 types: ["Soup", "Sandwich & Toast"]
 protein: ["Vegetarian"]
 description: "These two go hand in hand, no matter what. The secret to crispy, golden bread is mayonnaise! And you have no idea how good Nature's Own Thick Sliced Multigrain bread is."
-image: "/images/uploads/tomato-soup-grilled-cheese.jpg"
-image_position: "50% 47%"
+image: "/images/uploads/tomato-soup-grilled-cheese-photo.jpg"
+image_position: "50% 43%"
 image_alt: "Tomato Soup with Grilled Cheese"
 prep_time: 10
 cook_time: 50

@@ -4,8 +4,8 @@ date: 2023-02-06T11:09:00
 category: healthy-desserts
 types: ["Pies & Tarts"]
 description: "You have no idea how delicious this tart is with the new vegan Nucolato. It's vegan, gluten-free and free of refined sugar."
-image: "/images/uploads/hazelnut-tart-with-nucolato.jpg"
-image_position: "50% 43%"
+image: "/images/uploads/hazelnut-tart-with-nucolato-photo.jpg"
+image_position: "50% 47%"
 image_alt: "Hazelnut Chocolate Tart with Nucolato"
 prep_time: 
 cook_time: 17

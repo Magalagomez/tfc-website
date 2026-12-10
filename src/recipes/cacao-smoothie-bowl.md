@@ -4,8 +4,8 @@ date: 2023-04-01T12:47:00
 category: breakfast
 types: ["Smoothie Bowls"]
 description: "Tastes just like dessert for breakfast!"
-image: "/images/uploads/cacao-smoothie-bowl.jpg"
-image_position: "50% 53%"
+image: "/images/uploads/cacao-smoothie-bowl-photo.jpg"
+image_position: "50% 61%"
 image_alt: "Cacao Smoothie Bowl"
 prep_time: 5
 cook_time: 

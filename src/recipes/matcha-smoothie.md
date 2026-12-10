@@ -4,8 +4,8 @@ date: 2024-03-17T13:25:00
 category: breakfast
 types: ["Smoothies"]
 description: "My new favorite smoothie, because the matcha helps me start my day with energy."
-image: "/images/uploads/matcha-smoothie.jpg"
-image_position: "50% 39%"
+image: "/images/uploads/matcha-smoothie-photo.jpg"
+image_position: "50% 28%"
 image_alt: "Matcha Smoothie"
 prep_time: 5
 cook_time: 

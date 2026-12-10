@@ -4,7 +4,7 @@ date: 2023-05-21T11:46:00
 category: breakfast
 types: ["Oatmeal"]
 description: "If you're craving a healthy but deliciously chocolatey breakfast, you have to make these baked oats with M de Maní dark chocolate sea salt almond butter."
-image: "/images/uploads/chocolate-baked-oats.jpg"
+image: "/images/uploads/chocolate-baked-oats-photo.jpg"
 image_alt: "Chocolate Baked Oats"
 prep_time: 5
 cook_time: 20

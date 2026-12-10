@@ -3,8 +3,8 @@ title: "Beet Hummus"
 date: 2023-03-12T11:01:00
 category: appetizers
 description: "For Women's Month, we wanted to share this delicious recipe to enjoy with your favorite Half and Half chips!"
-image: "/images/uploads/beet-hummus.jpg"
-image_position: "50% 43%"
+image: "/images/uploads/beet-hummus-photo.jpg"
+image_position: "50% 59%"
 image_alt: "Beet Hummus"
 prep_time: 10
 cook_time: 60
