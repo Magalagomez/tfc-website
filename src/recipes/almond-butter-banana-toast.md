@@ -4,8 +4,8 @@ date: 2023-03-17T09:30:00
 category: breakfast
 types: ["Toasts"]
 description: "My favorite bread for toast is sourdough, and with almond butter and banana it's the perfect combination!"
-image: "/images/uploads/almond-butter-banana-toast.jpg"
-image_position: "50% 37%"
+image: "/images/uploads/almond-butter-banana-toast-photo.jpg"
+image_position: "50% 63%"
 image_alt: "Almond Butter Banana Toast"
 prep_time: 5
 cook_time: 
