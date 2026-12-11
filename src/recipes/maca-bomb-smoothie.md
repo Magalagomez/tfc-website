@@ -4,7 +4,8 @@ date: 2026-05-12T09:00:00
 category: breakfast
 types: ["Smoothies"]
 description: "Erewhon has become famous for its celebrity collab smoothies, and I love recreating them at home. Since I tried this one, I make it at least once a week. Morama launched a new product mixing 2 of their most popular ones, and it turned out amazing in this smoothie!"
-image: ""
+image: "/images/uploads/maca-bomb-smoothie.jpg"
+image_position: "50% 37%"
 image_alt: "Maca Bomb Smoothie"
 prep_time: 5
 cook_time:
@@ -24,5 +25,5 @@ ingredients:
 steps:
   - "Blend all the ingredients until completely combined."
   - "Serve and enjoy!"
-draft: true
+draft: false
 ---

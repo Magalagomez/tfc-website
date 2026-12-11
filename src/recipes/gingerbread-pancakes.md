@@ -4,7 +4,8 @@ date: 2025-12-11T09:00:00
 category: breakfast
 types: ["Pancakes & Waffles"]
 description: "A holiday breakfast! Perfect for cold mornings, these pancakes come out fluffy and fragrant, with that classic gingerbread touch from the molasses and spices."
-image: ""
+image: "/images/uploads/gingerbread-pancakes.jpg"
+image_position: "50% 39%"
 image_alt: "Gingerbread Pancakes"
 prep_time: 5
 cook_time: 15
@@ -30,5 +31,5 @@ steps:
   - "Add the wet ingredients and mix until combined."
   - "In a pan over medium-low heat, make the pancakes using 1/4 of the batter for each one. Flip them when they're cooked underneath and repeat until you use all the batter."
   - "Serve and top with your favorite toppings. I added Greek yogurt with vanilla and cinnamon, maple syrup with molasses, chopped pecans and a dusting of powdered sugar."
-draft: true
+draft: false
 ---

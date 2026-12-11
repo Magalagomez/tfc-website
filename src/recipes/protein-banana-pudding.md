@@ -3,7 +3,8 @@ title: "High-Protein Banana Pudding"
 date: 2025-11-10T09:00:00
 category: breakfast
 description: "Have you ever tried the famous Banana Pudding from Magnolia Bakery? You'll be surprised how close this version tastes, and you can make it at home with just a few ingredients. It's much healthier too!"
-image: ""
+image: "/images/uploads/protein-banana-pudding.jpg"
+image_position: "50% 20%"
 image_alt: "High-Protein Banana Pudding"
 prep_time: 10
 cook_time:
@@ -22,5 +23,5 @@ steps:
   - "Cut the banana into thin slices."
   - "Crush the protein cookies into very small pieces."
   - "In 2 jars, alternate layers of yogurt, banana and cookie. Cover and refrigerate overnight. Enjoy the next morning!"
-draft: true
+draft: false
 ---

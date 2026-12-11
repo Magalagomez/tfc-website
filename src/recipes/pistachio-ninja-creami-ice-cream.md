@@ -4,7 +4,8 @@ date: 2026-07-25T09:00:00
 category: healthy-desserts
 types: ["Frozen Treats"]
 description: "Creamy pistachio ice cream made in the Ninja Creami."
-image: ""
+image: "/images/uploads/pistachio-ninja-creami-ice-cream.jpg"
+image_position: "50% 43%"
 image_alt: "Pistachio Ninja Creami Ice Cream"
 prep_time: 10
 cook_time:
@@ -25,5 +26,5 @@ steps:
   - "Spin the pint on the \"Lite Ice Cream\" setting."
   - "Re-spin until it reaches the texture you like, adding 1 tbsp of milk before each re-spin. (I re-spun mine 2 times.)"
 tips: "You need to freeze the base overnight, so start the day before."
-draft: true
+draft: false
 ---

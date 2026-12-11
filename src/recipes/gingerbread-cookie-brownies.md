@@ -4,7 +4,8 @@ date: 2025-12-16T09:00:00
 category: healthy-desserts
 types: ["Brownies & Bars"]
 description: "Upgrade your usual brownies with a holiday twist! A sugar-free Christmas dessert."
-image: ""
+image: "/images/uploads/gingerbread-cookie-brownies.jpg"
+image_position: "50% 57%"
 image_alt: "Gingerbread Cookie Brownies"
 prep_time: 25
 cook_time: 24
@@ -38,5 +39,5 @@ steps:
   - "Bake for 20 to 24 minutes."
   - "Let cool completely and decorate with royal icing (optional)."
   - "Cut into 9 squares and enjoy!"
-draft: true
+draft: false
 ---

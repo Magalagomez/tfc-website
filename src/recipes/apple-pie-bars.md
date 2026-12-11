@@ -4,7 +4,8 @@ date: 2025-12-03T09:00:00
 category: healthy-desserts
 types: ["Brownies & Bars"]
 description: "All the flavor of apple pie in an easy bar, with an almond flour base and crumble."
-image: ""
+image: "/images/uploads/apple-pie-bars.jpg"
+image_position: "50% 43%"
 image_alt: "Apple Pie Bars"
 prep_time: 25
 cook_time: 30
@@ -44,5 +45,5 @@ steps:
   - "Let cool for 30 minutes, then refrigerate for at least 1 hour."
   - "Mix the powdered sugar and almond milk for the glaze and drizzle it over the cooled bars, cut into squares."
 tips: "Keep refrigerated."
-draft: true
+draft: false
 ---

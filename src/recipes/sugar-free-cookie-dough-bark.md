@@ -4,7 +4,7 @@ date: 2025-12-07T09:00:00
 category: healthy-desserts
 types: ["Frozen Treats"]
 description: "A snack to keep in your freezer for when you're craving something sweet but healthy and delicious! The keto cookies give it the perfect touch."
-image: ""
+image: "/images/uploads/sugar-free-cookie-dough-bark.jpg"
 image_alt: "Sugar-Free Cookie Dough Bark"
 prep_time: 15
 cook_time:
@@ -26,5 +26,5 @@ steps:
   - "Pour the melted chocolate over the base and top with the crushed keto cookies. Put the tray in the freezer for at least 1 hour to harden."
   - "Take it out of the freezer, cut into pieces and enjoy!"
 tips: "Keep in the freezer."
-draft: true
+draft: false
 ---

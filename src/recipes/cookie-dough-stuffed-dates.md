@@ -4,7 +4,7 @@ date: 2026-02-28T09:00:00
 category: healthy-desserts
 types: ["Bites & Truffles"]
 description: "The perfect snack when you want something sweet, healthy and delicious... but easy to make."
-image: ""
+image: "/images/uploads/cookie-dough-stuffed-dates.jpg"
 image_alt: "Cookie Dough Stuffed Dates"
 prep_time: 20
 cook_time:
@@ -29,5 +29,5 @@ steps:
   - "Melt the dark chocolate with the coconut oil in the microwave in 30-second intervals and coat the dates with the chocolate."
   - "Crush the keto cookies and sprinkle them over each date."
   - "Refrigerate until the chocolate hardens and enjoy."
-draft: true
+draft: false
 ---
