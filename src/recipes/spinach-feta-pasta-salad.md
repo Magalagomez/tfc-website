@@ -5,7 +5,7 @@ category: lunch-and-dinners
 types: ["Salad"]
 protein: ["Vegetarian"]
 description: "Fresh, light and delicious, with ingredients I'm sure you have at home. Make it as a side for any meal."
-image: "/images/uploads/spinach-feta-pasta-salad.jpg"
+image: "/images/uploads/spinach-feta-pasta-salad-photo.jpg"
 image_alt: "Spinach Feta Pasta Salad"
 prep_time: 15
 cook_time: 

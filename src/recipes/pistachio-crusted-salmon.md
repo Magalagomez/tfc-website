@@ -5,7 +5,7 @@ category: lunch-and-dinners
 types: ["Main"]
 protein: ["Fish & Seafood"]
 description: "There are endless ways to cook salmon, but this is my favorite! I love the salmon and all the products from Coral Seafood Service because they're top quality and delivered right to your door."
-image: "/images/uploads/pistachio-crusted-salmon.jpg"
+image: "/images/uploads/pistachio-crusted-salmon-photo.jpg"
 image_alt: "Pistachio Crusted Salmon"
 prep_time: 10
 cook_time: 17

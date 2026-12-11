@@ -5,7 +5,7 @@ category: lunch-and-dinners
 types: ["Side Dish"]
 protein: ["Vegetarian"]
 description: "I love serving my salads or any meal with vegetables, and this is a great option. It's very easy and quick."
-image: "/images/uploads/parmesan-roasted-broccoli.jpg"
+image: "/images/uploads/parmesan-roasted-broccoli-photo.jpg"
 image_alt: "Parmesan Roasted Broccoli"
 prep_time: 5
 cook_time: 20

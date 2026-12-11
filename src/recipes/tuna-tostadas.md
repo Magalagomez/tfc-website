@@ -5,8 +5,7 @@ category: lunch-and-dinners
 types: ["Main"]
 protein: ["Fish & Seafood"]
 description: "For as long as I can remember, we've had tuna tostadas every Monday for dinner. We like them for a light dinner after the weekend. Everyone likes them differently, but this is how I make mine."
-image: "/images/uploads/tuna-tostadas.jpg"
-image_position: "50% 37%"
+image: "/images/uploads/tuna-tostadas-photo.jpg"
 image_alt: "Tuna Tostadas"
 prep_time: 10
 cook_time: 

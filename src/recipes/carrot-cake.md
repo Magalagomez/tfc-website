@@ -4,8 +4,8 @@ date: 2024-11-08T08:17:00
 category: desserts
 types: ["Cakes"]
 description: "This is the only carrot cake recipe you need! I love it because it's one of the moistest, most flavorful cakes I've tried, and it's perfect any time of year."
-image: "/images/uploads/carrot-cake-photo.jpg"
-image_position: "50% 57%"
+image: "/images/uploads/carrot-cake-photo2.jpg"
+image_position: "50% 30%"
 image_alt: "Carrot Cake"
 prep_time: 30
 cook_time: 55
