@@ -41,7 +41,7 @@ layout: base.njk
     <div class="instructions">
       <h2>Instructions</h2>
       <ol class="steps">
-        {% for s in steps %}<li itemprop="recipeInstructions">{{ s }}</li>{% endfor %}
+        {% for s in steps %}{% if s | trim | last == ":" %}<li class="step-group">{{ s | trim | replace(r/:$/, "") }}</li>{% else %}<li itemprop="recipeInstructions">{{ s }}</li>{% endif %}{% endfor %}
       </ol>
       {% if tips %}<div class="tips"><h3>✦ Tips from the kitchen</h3><p>{{ tips }}</p></div>{% endif %}
       {% if content | striptags | trim %}<div class="prose story">{{ content | safe }}</div>{% endif %}
